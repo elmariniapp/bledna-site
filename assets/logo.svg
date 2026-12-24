@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<radialGradient id="bg" cx="50%" cy="42%" r="75%">
+<stop offset="0%" stop-color="#F43A32"/><stop offset="55%" stop-color="#E01B24"/><stop offset="100%" stop-color="#C40F1D"/>
+</radialGradient>
+<filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#7A0008" flood-opacity="0.35"/></filter>
+<filter id="starshadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#7A0008" flood-opacity="0.35"/></filter>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<g fill="none" stroke="#FFF7EA" stroke-width="5" opacity="0.92">
+<circle cx="512" cy="512" r="330"/>
+<ellipse cx="512" cy="512" rx="168" ry="330"/>
+<ellipse cx="512" cy="512" rx="330" ry="128"/>
+</g>
+<circle cx="512" cy="512" r="362" fill="none" stroke="#E9B949" stroke-width="10"/>
+<g filter="url(#starshadow)" fill="none" stroke-linejoin="miter" stroke-miterlimit="10">
+<polygon points="512.00,244.00 669.53,728.82 257.12,429.18 766.88,429.18 354.47,728.82" stroke="#E9B949" stroke-width="56"/>
+<polygon points="512.00,244.00 669.53,728.82 257.12,429.18 766.88,429.18 354.47,728.82" stroke="#006B3F" stroke-width="42"/>
+</g>
+<g transform="translate(299.22,219.14)" filter="url(#soft)"><circle cx="0" cy="-34" r="23" fill="#FFF7EA"/><path d="M -42 44 C -42 14 -22 2 0 2 C 22 2 42 14 42 44 Z" fill="#FFF7EA"/></g><g transform="translate(724.78,219.14)" filter="url(#soft)"><circle cx="0" cy="-34" r="23" fill="#FFF7EA"/><path d="M -42 44 C -42 14 -22 2 0 2 C 22 2 42 14 42 44 Z" fill="#FFF7EA"/></g><g transform="translate(856.28,623.86)" filter="url(#soft)"><circle cx="0" cy="-34" r="23" fill="#FFF7EA"/><path d="M -42 44 C -42 14 -22 2 0 2 C 22 2 42 14 42 44 Z" fill="#FFF7EA"/></g><g transform="translate(512.00,874.00)" filter="url(#soft)"><circle cx="0" cy="-34" r="23" fill="#FFF7EA"/><path d="M -42 44 C -42 14 -22 2 0 2 C 22 2 42 14 42 44 Z" fill="#FFF7EA"/></g><g transform="translate(167.72,623.86)" filter="url(#soft)"><circle cx="0" cy="-34" r="23" fill="#FFF7EA"/><path d="M -42 44 C -42 14 -22 2 0 2 C 22 2 42 14 42 44 Z" fill="#FFF7EA"/></g>
+</svg>
