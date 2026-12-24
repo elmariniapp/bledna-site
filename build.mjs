@@ -12,14 +12,15 @@ ${body}
 <script src="app.js"></script></body></html>`;
 
 // Emblème : globe, étoile qui se dessine, membres en orbite.
-const star = '250,119 327,356 125,210 375,210 173,356';
+// Le tracé part du milieu d'un côté : partir d'une pointe la laisserait entaillée.
+const star = 'M288.5 237.5L327 356L125 210L375 210L173 356L250 119Z';
 const member = (x, y) => `<g transform="translate(${x} ${y})"><g class="back"><circle r="25" fill="#fff7ea"/><circle cy="-7" r="7" fill="#b3121e"/><path d="M-13 14c0-9 6-13 13-13s13 4 13 13z" fill="#b3121e"/></g></g>`;
 const emblem = `<svg viewBox="0 0 500 500" aria-label="Emblème Bledna : une étoile verte au cœur d'un globe entouré de ses membres" role="img">
 <g fill="none" stroke="#fff7ea" stroke-width="2" opacity=".75">
 <circle class="draw" pathLength="1" cx="250" cy="250" r="162"/><ellipse class="draw" pathLength="1" style="--d:.2s" cx="250" cy="250" rx="82" ry="162"/><ellipse class="draw" pathLength="1" style="--d:.4s" cx="250" cy="250" rx="162" ry="63"/></g>
 <circle class="draw" pathLength="1" style="--d:.3s" cx="250" cy="250" r="178" fill="none" stroke="#e9b949" stroke-width="5"/>
-<polygon class="draw" pathLength="1" style="--d:.8s" points="${star}" fill="none" stroke="#e9b949" stroke-width="28"/>
-<polygon class="draw" pathLength="1" style="--d:1s" points="${star}" fill="none" stroke="#006b3f" stroke-width="20"/>
+<path class="draw" pathLength="1" style="--d:.8s" d="${star}" fill="none" stroke="#e9b949" stroke-width="28"/>
+<path class="draw" pathLength="1" style="--d:1s" d="${star}" fill="none" stroke="#006b3f" stroke-width="20"/>
 <circle cx="250" cy="250" r="226" fill="none" stroke="#e9b94955" stroke-width="1.5" stroke-dasharray="3 9"/>
 <g class="turn">${member(250, 24)}${member(465, 180)}${member(383, 433)}${member(117, 433)}${member(35, 180)}</g></svg>`;
 
@@ -39,7 +40,7 @@ fs.writeFileSync('index.html', page('Bledna — notre bled, où que tu vives', "
 <div class="cta"><a class="btn gold" href="#application">Découvrir l'application</a><a class="btn line" href="#engagements">Nos engagements</a></div>
 <p class="ar" lang="ar" dir="rtl">بلادنا فين ما كنتي</p></div>
 <div class="orbit">${emblem}
-<div class="chip" style="left:-2%;top:16%;--d:0s">Échanges<small>Questions et réponses publiques</small></div>
+<div class="chip" style="left:-4%;top:-7%;--d:0s">Échanges<small>Questions et réponses publiques</small></div>
 <div class="chip" style="right:-2%;top:47%;--d:-2s">En direct<small>Lives de la communauté</small></div>
 <div class="chip" style="left:4%;bottom:9%;--d:-4s">Ta ville<small>Météo et taux du jour</small></div></div>
 </div></div>
