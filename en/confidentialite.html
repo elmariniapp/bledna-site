@@ -1,24 +1,368 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy — Bledna</title><meta name="description" content="What Bledna collects, why, and how to stay in control.">
-<link rel="icon" href="../assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css"></head><body>
-<header><div class="wrap"><img src="../assets/logo.svg" alt=""><b>Bledna</b>
-<nav><a class="opt" href="index.html#application">The app</a><a class="opt" href="index.html#engagements">Commitments</a><a href="confidentialite.html">Privacy</a></nav></div></header>
-<main><div class="doc-head"><div class="wrap"><span class="pill"><i></i>Bledna</span><h1>Privacy</h1><p class="lead">What Bledna collects, why, and how to stay in control.</p></div></div><article class="doc"><p class="note">Last updated: 28/12/2026.</p><p><b>Data controller.</b> EL MARINI APP. Contact: <a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a>.</p>
-<p><b>Data collected.</b> Account (name or nickname, email, profile photo, city of origin and residence, language), published content (messages, photos, live comments), reports and help requests, device identifier for notifications, phone time zone to send reminders at the right time, security data and, for professionals, the information on their listing. Live video and sound are not recorded. Texts in the family space are encrypted on your phone: Bledna cannot read them, but knows the household members and the reminder dates.</p>
-<p><b>Purposes.</b> Running the account, the forum, lives and the family space, moderating and fighting scams, displaying the directory, sending the notifications and newsletter you have chosen, meeting our legal obligations.</p>
-<p><b>Legal bases.</b> Performance of the contract (account and services), legitimate interest (security, moderation), consent (newsletter, notifications).</p>
-<p><b>Google sign-in.</b> We only receive the information needed for the account (identifier, name, email and, where applicable, photo). We never post on your behalf and do not receive your password.</p>
-<p><b>Retention.</b> Active account: as long as you use it. Account deletion: 7 days after your request, which you can cancel during that time. Deleted message: erased after 30 days, unless a report is open. Room message: may be erased after 30 days. Item deleted from the family space: 7 days. Help requests: until the account is deleted. Export copy: 24 hours. Notifications: 180 days. Live comments: 24 hours after the live ends. Administration log: no retention period has been set to date.</p>
-<p><b>Photos.</b> A photo that is removed, refused or linked to a deleted account is no longer shown. Its file is then erased automatically, usually within 3 days. A copy may remain in our encrypted backups: write to <a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a>.</p>
-<p><b>PDF documents and voice messages.</b> A PDF is converted into images on your phone: only those images are sent, never the file. The team may check these images and voice messages before they are published. Once removed, they are no longer shown. Their files are then erased automatically, usually within 3 days. A copy may remain in our encrypted backups: write to <a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a>.</p>
-<p><b>Your rights.</b> Access, rectification, erasure, portability, objection and restriction. Write to <a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a>; reply within one month. The export offered in Profile does not include photos, live comments or your newsletter subscription: ask for them at the same address. You can complain to the CNIL (France) or your country's authority.</p>
-<p><b>Account deletion.</b> From Profile → “Delete my account and data”, or on request. Your account data is erased. Your public messages may remain, without your name: delete them first if you do not want to leave them.</p>
-<p><b>Newsletter.</b> It is only sent with your consent. You can unsubscribe in Profile or with the link in every issue.</p>
-<p><b>Sharing.</b> No sale of personal data. Providers: <b>Supabase</b> (database and photos in Paris, authentication), <b>Brevo</b> (emails, French company), <b>LiveKit</b> (live video and sound), <b>Google</b> (Firebase notifications, and sign-in if you choose it). These providers may process data outside the European Union: Supabase relies on standard contractual clauses, LiveKit and Google state that they adhere to the EU–US Data Privacy Framework.</p>
-<p><b>Other services.</b> <b>MyMemory (Translated S.r.l.)</b> receives a message's text only when you tap “Translate”; your phone contacts it directly, so it also sees your IP address. <b>MET Norway</b> (weather) and <b>Frankfurter</b> (exchange rates) are queried by the Bledna server and receive no data about you.</p>
-<p><b>Host of this website:</b> GitHub Pages, a service of GitHub, Inc. It may process your IP address outside the European Union and states that it adheres to the EU–US Data Privacy Framework.</p>
-<p><b>Cookies.</b> This website sets no cookies and uses no audience measurement tool.</p></article></main>
-<footer><div class="wrap"><b>Bledna · EL MARINI APP</b><a href="cgu.html">Terms of use</a><a href="confidentialite.html">Privacy</a><a href="suppression.html">Delete my account</a><a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a>
-<nav class="langs" aria-label="Languages"><a href="../confidentialite.html" lang="fr" hreflang="fr">Français</a><a href="../en/confidentialite.html" lang="en" hreflang="en" aria-current="page">English</a><a href="../nl/confidentialite.html" lang="nl" hreflang="nl">Nederlands</a><a href="../es/confidentialite.html" lang="es" hreflang="es">Español</a><a href="../it/confidentialite.html" lang="it" hreflang="it">Italiano</a><a href="../de/confidentialite.html" lang="de" hreflang="de">Deutsch</a><a href="../ar/confidentialite.html" lang="ar" hreflang="ar">العربية</a><a href="../pt/confidentialite.html" lang="pt" hreflang="pt">Português</a></nav></div></footer>
-<script src="../app.js"></script></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy policy — Bledna</title>
+<meta name="description" content="What Bledna collects, why, who it is shared with, and how to stay in control of your data.">
+<link rel="icon" href="../assets/logo.svg">
+<style>
+@font-face{font-family:Jakarta;src:url(../assets/PlusJakartaSans.ttf);font-weight:200 800;font-display:swap}
+:root{--noir:#1c1210;--rouge:#7d1119;--foret:#00472a;--bleu:#1d4677;--papier:#f6efe0;--encre:#21140f;--gris:#7a675a;--filet:rgba(33,20,15,.16);--vert:#006233;--menthe:#f0c662;--or:#d9ab45;--e:cubic-bezier(.16,1,.3,1);--m:clamp(1.1rem,2.8vw,2.6rem)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--papier);color:var(--encre);font:400 1.05rem/1.6 Jakarta,system-ui,sans-serif;letter-spacing:-.008em;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+body.fige{overflow:hidden}
+h1,h2,h3,strong{font-weight:400}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--menthe);outline-offset:3px}
+.skip{position:fixed;inset-inline-start:1rem;top:-10rem}.skip:focus{top:1rem;z-index:60;background:#fff;color:#000;padding:.6rem 1rem}
+.lien{position:relative;text-decoration:none;white-space:nowrap}
+.lien::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .55s var(--e)}
+.lien:hover::after{transform:scaleX(1);transform-origin:left}
+
+/* Barre */
+.barre{position:fixed;inset:0 0 auto;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem var(--m);font-size:.9rem;color:#fff;}
+.barre nav{display:flex;gap:1.1rem;position:absolute;left:50%;transform:translateX(-50%)}
+.barre button{background:none;border:0;color:inherit;font:inherit;cursor:pointer;display:flex;gap:.6rem;align-items:center;min-height:2.5rem}
+.barre button::after{content:"";width:14px;height:5px;border-block:1px solid currentColor}
+#ici{opacity:.65;max-width:42vw;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+@media (max-width:60rem){.barre nav{display:none}}
+
+.barre.pleine{color:var(--encre);background:rgba(246,239,224,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--filet);padding-block:.55rem}
+@media (max-width:60rem){.ouverture h1{grid-column:1/-1;order:-1;font-size:clamp(2.8rem,13vw,5rem);line-height:1.02;letter-spacing:-.045em;margin-bottom:1.5rem}.bas{grid-template-columns:1fr auto}}
+
+/* Menu plein écran */
+.menu{position:fixed;inset:0;z-index:40;background:var(--rouge);color:#fff;padding:5rem var(--m) var(--m);overflow:auto;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .8s var(--e),visibility 0s .8s}
+.menu.ouvert{clip-path:inset(0);visibility:visible;transition:clip-path .8s var(--e)}
+.menu ol{list-style:none}
+.menu li{border-top:1px solid rgba(255,255,255,.16);overflow:hidden}
+.menu a{display:flex;gap:1.2rem;align-items:baseline;padding:.55rem 0;text-decoration:none;font-size:clamp(1.7rem,6vh,3.6rem);line-height:1.15;letter-spacing:-.035em;transform:translateY(110%);transition:transform .8s var(--e),color .3s}
+.menu.ouvert a{transform:none}
+.menu a i{font-style:normal;font-size:.85rem;letter-spacing:0;color:var(--or);min-width:1.6rem}
+.menu a:hover,.menu a[aria-current=true]{color:var(--menthe)}
+.fermer{position:absolute;top:1.1rem;right:var(--m);background:none;border:0;color:#fff;font:inherit;cursor:pointer;min-height:2.5rem}
+
+/* Ouverture */
+.ouverture{position:relative;background:var(--rouge);color:#fff;color:#fff;min-height:100svh;display:flex;flex-direction:column;padding:4.6rem var(--m) var(--m)}
+.marque{display:block;width:100%;height:auto;overflow:hidden;fill:#f8eed6;font-weight:600;letter-spacing:-.06em}
+.marque text{font-size:300px}
+.js .marque text{transform:translateY(105%);transition:transform 1.3s var(--e)}
+.js .pret .marque text{transform:none}
+.bas{margin-top:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) auto;gap:1.5rem;align-items:end;padding-top:3rem;font-size:clamp(1rem,1.5vw,1.35rem);line-height:1.25}
+@media (min-width:60rem){.bas{grid-template-columns:18rem 18rem 1fr}}
+.bas a{justify-self:end;text-decoration:none;font-size:1.5rem}
+h1{font-size:inherit;line-height:inherit}
+
+/* Frise zellige */
+.ouverture::after,footer::before{content:"";display:block;height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' fill='none' stroke='%23d9ab45' stroke-width='1.3'%3E%3Cpath d='M7 7h14v14H7z'/%3E%3Cpath d='M14 4.1 23.9 14 14 23.9 4.1 14z'/%3E%3C/svg%3E") repeat-x center}
+.ouverture::after{position:absolute;inset:auto 0 0}
+.ouverture{padding-bottom:calc(var(--m) + 28px)}
+footer::before{margin:calc(clamp(4rem,9vw,7rem) * -1 + 12px) calc(var(--m) * -1) clamp(2.5rem,6vw,4.5rem)}
+.menu a i{color:var(--or)}
+
+/* Manifeste */
+.manifeste{padding:clamp(6rem,16vh,11rem) var(--m)}
+.manifeste p{font-size:clamp(2rem,5.6vw,5.4rem);line-height:1.06;letter-spacing:-.04em;text-indent:clamp(2.5rem,14vw,13rem);max-width:19em}
+.js .manifeste .m{opacity:.13;transition:opacity .45s linear}
+.js .manifeste .m.lu{opacity:1}
+
+/* Bande de cartes */
+.bande{position:relative}
+.colle{padding-bottom:4rem}
+.tete{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--filet);margin-inline:var(--m);padding:1rem 0 1.5rem}
+.cartes{list-style:none;display:flex;gap:1rem;overflow-x:auto;padding-inline:var(--m);scroll-snap-type:x mandatory;scroll-padding-inline:var(--m);scrollbar-width:none}
+.c{flex:0 0 min(78vw,25rem);aspect-ratio:4/5;max-height:66vh;display:flex;flex-direction:column;padding:1.6rem;border-radius:6px;scroll-snap-align:start}
+.c span{font-size:1.05rem}
+.c strong{margin-block:auto;font-size:clamp(4rem,9vw,7rem);line-height:.9;letter-spacing:-.06em}
+.c p{font-size:1.05rem;line-height:1.4;max-width:16rem;opacity:.72}
+.nuit{background:var(--rouge);color:#fff}.sable{background:#eaddc2}.vert{background:var(--vert);color:#fff}.blanc{background:var(--bleu);color:#fff}.or{background:var(--or)}
+@media (min-width:60rem) and (prefers-reduced-motion:no-preference){
+  .js .colle{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;padding:3rem 0 0;overflow:hidden}
+  .js .cartes{overflow:visible;width:max-content;will-change:transform}
+}
+
+/* Sections */
+main section{display:grid;gap:2rem;margin-inline:var(--m);padding-block:clamp(4rem,9vw,8rem);border-top:1px solid var(--filet);scroll-margin-top:0}
+@media (min-width:60rem){main section{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:4rem;align-items:start}main section>header{position:sticky;top:5.5rem}}
+.num{font-size:.9rem;color:var(--rouge)}
+h2{font-size:clamp(2.3rem,4.8vw,4.6rem);line-height:1.02;letter-spacing:-.045em;margin-top:1rem;text-wrap:balance}
+.mo{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+.mo>span{display:inline-block}
+.js .mots .mo>span{transform:translateY(112%);transition:transform 1.1s var(--e)}
+.js .mots.in .mo>span{transform:none}
+.brief{margin-bottom:3rem;font-size:clamp(1.35rem,2.3vw,2rem);line-height:1.22;letter-spacing:-.025em}
+.brief strong{display:block;font-size:.85rem;letter-spacing:0;color:var(--gris);margin-bottom:.9rem}
+.prose{max-width:38rem}
+.prose p,.prose li,.body>div,dd{color:#373b37}
+.prose>p{margin-bottom:1rem}
+.prose b{font-weight:650;color:var(--encre)}
+h3{font-size:1.35rem;letter-spacing:-.025em;margin:2.6rem 0 .6rem;padding-top:1rem;border-top:1px solid var(--filet)}
+.prose>ul{list-style:none;margin-bottom:1rem}
+.prose>ul li{padding:.7rem 0;border-bottom:1px solid var(--filet)}
+dl.rows{margin:.6rem 0 2rem;border-top:1px solid var(--encre)}
+dl.rows>div{display:grid;gap:.1rem;padding:.85rem 0;border-bottom:1px solid var(--filet)}
+@media (min-width:36rem){dl.rows>div{grid-template-columns:1fr 1.1fr;gap:1.5rem}}
+dt{font-weight:500}
+details{border-bottom:1px solid var(--filet)}
+details:first-of-type{margin-top:1.5rem;border-top:1px solid var(--encre)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.15rem 0;cursor:pointer;list-style:none;font-size:1.3rem;line-height:1.3;letter-spacing:-.025em;transition:padding .55s var(--e),color .3s}
+summary::-webkit-details-marker{display:none}
+summary:hover{padding-left:.7rem;color:var(--vert)}
+summary::after{content:"+";flex:none;font-size:1.8rem;font-weight:200;line-height:1;transition:transform .55s var(--e)}
+details[open]>summary::after{transform:rotate(135deg)}
+.body{overflow:hidden}.body>div{padding-bottom:1.4rem}
+.fleche{display:inline-block;margin-top:1.5rem;font-size:clamp(1.8rem,3.6vw,3rem);letter-spacing:-.04em;line-height:1.2;text-decoration:none;border-bottom:1px solid currentColor;transition:color .3s}
+.fleche::after{content:" ↗";display:inline-block;transition:transform .5s var(--e)}
+.fleche:hover{color:var(--vert)}.fleche:hover::after{transform:translate(.15em,-.15em)}
+
+/* Pied */
+footer{background:var(--foret);color:#fff;padding:clamp(4rem,9vw,7rem) var(--m) var(--m)}
+.pied{display:grid;gap:3rem;margin-bottom:clamp(4rem,10vw,8rem)}
+@media (min-width:60rem){.pied{grid-template-columns:2fr 1fr 1fr}}
+.pied .slogan{font-size:clamp(2rem,4vw,3.4rem);line-height:1.05;letter-spacing:-.045em}
+.pied ul{list-style:none;display:grid;gap:.45rem;justify-items:start;align-content:start}
+.js .rise{opacity:0;transform:translateY(40px);transition:opacity 1s var(--e),transform 1.2s var(--e)}
+.js .rise.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rise,.js .marque text,.js .mots .mo>span{opacity:1;transform:none}.js .manifeste .m{opacity:1}
+}
+@media print{.barre,.menu,.ouverture,.bande{display:none}.js .rise,.js .mots .mo>span{opacity:1;transform:none}main section{display:block}}
+.langues{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;margin-bottom:2rem;font-size:.9rem;color:rgba(255,255,255,.65)}.langues [aria-current]{color:#fff}
+.marque{direction:ltr}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Skip to content</a>
+<div class="barre">
+  <button type="button" id="ouvrir" aria-expanded="false" aria-controls="menu">Contents <span id="ici"></span></button>
+  <nav aria-label="Shortcuts"><a class="lien" href="#collecte">Data</a><a class="lien" href="#securite">Retention</a><a class="lien" href="#droits">Rights</a><a class="lien" href="index.html">Home</a></nav>
+  <a class="lien" href="mailto:support@elmariniapp.com">Write to us ↗</a>
+</div>
+<div class="menu" id="menu" role="dialog" aria-label="Contents">
+  <button type="button" class="fermer">Close ✕</button>
+  <ol><li><a href="#responsable"><i>01</i><span>Controller</span></a></li><li><a href="#collecte"><i>02</i><span>Data we collect</span></a></li><li><a href="#utilisation"><i>03</i><span>Use</span></a></li><li><a href="#securite"><i>04</i><span>Storage and retention</span></a></li><li><a href="#partage"><i>05</i><span>Sharing</span></a></li><li><a href="#droits"><i>06</i><span>Your rights</span></a></li><li><a href="#cookies"><i>07</i><span>Cookies</span></a></li><li><a href="#contact"><i>08</i><span>Contact</span></a></li></ol>
+</div>
+
+<header class="ouverture">
+  <svg class="marque" role="img" aria-label="Bledna" viewBox="0 0 960 260"><text x="0" y="240">Bledna</text></svg>
+  <div class="bas">
+    <h1>Privacy.<br>Your data, no detours.</h1>
+    <p>Updated<br><time datetime="2026-12-28">28 December 2026</time></p>
+    <a href="#resume" aria-label="Lire la suite">↓</a>
+  </div>
+</header>
+
+<div class="manifeste" id="resume"><p>We keep what is needed to run Bledna and protect its community. Nothing is sold, and you can take it all back.</p></div>
+
+<div class="bande"><div class="colle">
+  <div class="tete"><span>At a glance</span><a class="lien" href="mailto:support@elmariniapp.com">support@elmariniapp.com</a></div>
+  <ul class="cartes"><li class="c nuit"><span>Data sold</span><strong>0</strong><p>No personal data is ever sold.</p></li><li class="c sable"><span>GPS location</span><strong>Never</strong><p>Weather follows the cities you choose.</p></li><li class="c vert"><span>Hosting</span><strong>Paris</strong><p>Database and photos.</p></li><li class="c blanc"><span>Cookies on this site</span><strong>0</strong><p>No audience measurement.</p></li><li class="c or"><span>Deletion</span><strong>7 days</strong><p>After your request, can be cancelled during that time.</p></li><li class="c nuit"><span>Reply</span><strong>1 month</strong><p>At most, to any request about your rights.</p></li></ul>
+</div></div>
+
+<main id="contenu">
+
+<!-- À ADAPTER : identité du responsable, selon tes mentions légales. -->
+<section id="responsable">
+  <header><span class="num">01</span><h2 class="mots">Data controller</h2></header><div class="contenu rise">
+  <div class="prose">
+    <p><b>EL MARINI APP</b> is responsible for the processing described on this page, for the Bledna app and this site.</p>
+    <p>Contact: <a href="mailto:support@elmariniapp.com">support@elmariniapp.com</a>.</p>
+  </div>
+</div></section>
+
+<section id="collecte">
+  <header><span class="num">02</span><h2 class="mots">Data we collect</h2></header><div class="contenu rise">
+  <aside class="brief"><strong>In short</strong><p>Only what serves a feature you use. Bledna does not ask for your GPS position.</p></aside>
+  <div class="prose">
+    <h3>Your account</h3>
+    <p>Name or nickname, email, profile photo, town of origin and of residence, language.</p>
+    <h3>Weather, exchange rates and services</h3>
+    <p>Bledna does not read your phone’s location: weather and services rely on the towns you enter or choose.</p>
+    <h3>What you publish</h3>
+    <ul>
+      <li>Messages, photos, live comments, voice messages.</li>
+      <li>Reports and help requests.</li>
+      <li>For professionals: the information on their listing.</li>
+    </ul>
+    <h3>Technical data</h3>
+    <p>Device identifier for notifications, phone time zone to send reminders at the right time, and security data.</p>
+    <div>
+      <details><summary>Camera, microphone and lives</summary><div class="body"><div>The camera and microphone are used when you start a live or record a voice message. Live video and audio are not recorded.</div></div></details>
+      <details><summary>PDF documents and voice messages</summary><div class="body"><div>A PDF is turned into images on your phone: only those images are sent, never the file. The team may check these images and voice messages before they are published.</div></div></details>
+      <details><summary>Family space</summary><div class="body"><div>Family space texts are encrypted on your phone: Bledna cannot read them, but knows the household members and reminder dates.</div></div></details>
+      <details><summary>Sign in with Google</summary><div class="body"><div>We only receive what the account needs: identifier, name, email and, where applicable, photo. We never post in your name and never receive your password.</div></div></details>
+    </div>
+  </div>
+</div></section>
+
+<section id="utilisation">
+  <header><span class="num">03</span><h2 class="mots">How we use data</h2></header><div class="contenu rise">
+  <aside class="brief"><strong>In short</strong><p>To run the app and protect its members. Newsletter and notifications only if you want them.</p></aside>
+  <div class="prose">
+    <ul>
+      <li><b>Personalise</b>: your account, language, towns and the directory.</li>
+      <li><b>Run</b> the forum, lives and family space.</li>
+      <li><b>Secure</b>: moderate and fight scams.</li>
+      <li><b>Verify professionals</b>: Bledna checks before showing the “Verified pro” badge; a subscription never grants it.</li>
+      <li><b>Inform you</b>: the notifications and newsletter you chose.</li>
+      <li><b>Comply</b> with our legal obligations.</li>
+    </ul>
+    <h3>Legal bases (GDPR)</h3>
+    <dl class="rows">
+      <div><dt>Performance of the contract</dt><dd>Account and services</dd></div>
+      <div><dt>Legitimate interest</dt><dd>Security and moderation</dd></div>
+      <div><dt>Consent</dt><dd>Newsletter and notifications</dd></div>
+    </dl>
+    <h3>Newsletter</h3>
+    <p>It is only sent with your agreement. You can unsubscribe in Profile or through the link in every email.</p>
+  </div>
+</div></section>
+
+<section id="securite">
+  <header><span class="num">04</span><h2 class="mots">Storage, security and retention</h2></header><div class="contenu rise">
+  <aside class="brief"><strong>In short</strong><p>Database and photos hosted in Paris. Each kind of data has a lifetime, listed below.</p></aside>
+  <div class="prose">
+    <ul>
+      <li><b>Hosting</b>: database and photos in Paris (Supabase).</li>
+      <li><b>Encryption</b>: HTTPS exchanges, family space texts encrypted on your phone, encrypted backups.</li>
+      <li><b>Access</b>: access rules limit what each person can read; administration is protected by two-factor authentication.</li>
+    </ul>
+    <h3>Retention periods</h3>
+    <dl class="rows">
+      <div><dt>Active account</dt><dd>For as long as you use it</dd></div>
+      <div><dt>Account deletion</dt><dd>7 days after your request, can be cancelled during that time</dd></div>
+      <div><dt>Deleted message</dt><dd>Erased after 30 days, unless a report is open</dd></div>
+      <div><dt>Room message</dt><dd>May be erased after 30 days</dd></div>
+      <div><dt>Item deleted from the family space</dt><dd>7 days</dd></div>
+      <div><dt>Help requests</dt><dd>Until the account is deleted</dd></div>
+      <div><dt>Export copy</dt><dd>24 hours</dd></div>
+      <div><dt>Notifications</dt><dd>180 days</dd></div>
+      <div><dt>Comments on a live</dt><dd>24 hours after it ends</dd></div>
+      <div><dt>Administration log</dt><dd>No period is set yet</dd></div>
+    </dl>
+    <div>
+      <details><summary>What happens to removed photos and files?</summary><div class="body"><div>A photo that is removed, refused or linked to a deleted account, like a removed document or voice message, is no longer shown. The file is then erased automatically, usually within 3 days. A copy may remain in our encrypted backups: write to <a href="mailto:support@elmariniapp.com">support@elmariniapp.com</a>.</div></div></details>
+    </div>
+  </div>
+</div></section>
+
+<section id="partage">
+  <header><span class="num">05</span><h2 class="mots">Sharing with third parties</h2></header><div class="contenu rise">
+  <aside class="brief"><strong>In short</strong><p>No data is sold. Only the technical providers we need are involved.</p></aside>
+  <div class="prose">
+    <p><b>We do not sell any personal data.</b></p>
+    <dl class="rows">
+      <div><dt>Supabase</dt><dd>Database and photos in Paris, authentication</dd></div>
+      <div><dt>Brevo</dt><dd>Emails (French company)</dd></div>
+      <div><dt>LiveKit</dt><dd>Live video and audio</dd></div>
+      <div><dt>Google</dt><dd>Firebase notifications, and sign-in if you choose it</dd></div>
+      <div><dt>GitHub Pages</dt><dd>Hosting of this site (GitHub, Inc.); may process your IP address</dd></div>
+    </dl>
+    <div>
+      <details><summary>Transfers outside the European Union</summary><div class="body"><div>These providers may process data outside the European Union: Supabase relies on standard contractual clauses; LiveKit, Google and GitHub state that they adhere to the EU–US Data Privacy Framework.</div></div></details>
+      <details><summary>Translation, weather and exchange rates</summary><div class="body"><div>MyMemory (Translated S.r.l.) receives the text of a message only when you tap “Translate”; your phone contacts it directly, so it also sees your IP address. MET Norway (weather) and Frankfurter (exchange rates) are queried by the Bledna server and receive no data about you.</div></div></details>
+    </div>
+  </div>
+</div></section>
+
+<section id="droits">
+  <header><span class="num">06</span><h2 class="mots">Your rights</h2></header><div class="contenu rise">
+  <aside class="brief"><strong>In short</strong><p>You can ask for anything. To leave: Profile → “Delete my account and data”.</p></aside>
+  <div class="prose">
+    <p>Under the GDPR you have the rights of <b>access</b>, <b>rectification</b>, <b>erasure</b>, <b>portability</b>, <b>objection</b> and <b>restriction</b>. Write to <a href="mailto:support@elmariniapp.com">support@elmariniapp.com</a>; we reply within one month.</p>
+    <div>
+      <details><summary>Export my data</summary><div class="body"><div>The export offered in Profile does not include photos, live comments or the newsletter subscription: ask for them at the same address.</div></div></details>
+      <details><summary>Delete my account and data</summary><div class="body"><div>From Profile → “Delete my account and data”, or on request (<a href="suppression.html">see how</a>). Your account data is erased. Your public messages may remain, without your name: delete them first if you do not want to leave them.</div></div></details>
+      <details><summary>Make a complaint</summary><div class="body"><div>You can contact the <a href="https://www.cnil.fr/fr/plaintes" rel="noopener">CNIL</a> (France) or the data protection authority of your country.</div></div></details>
+    </div>
+  </div>
+</div></section>
+
+<section id="cookies">
+  <header><span class="num">07</span><h2 class="mots">Cookies and trackers</h2></header><div class="contenu rise">
+  <div class="prose"><p>This site sets <b>no cookies</b> and uses <b>no audience measurement tool</b>.</p></div>
+</div></section>
+
+<!-- À ADAPTER : si un délégué à la protection des données est désigné, l'indiquer ici. -->
+<section id="contact">
+  <header><span class="num">08</span><h2 class="mots">Privacy contact</h2></header><div class="contenu rise">
+  <div class="prose">
+    <p>A question or a request about your data? Write to privacy support. We reply within one month at most.</p>
+    <a class="fleche" href="mailto:support@elmariniapp.com?subject=Confidentialit%C3%A9%20Bledna">Write to support</a>
+  </div>
+</div></section>
+
+</main>
+
+<footer>
+  <div class="pied">
+    <p class="slogan">A question about your data?<br>We answer.</p>
+    <ul><li><a class="lien" href="index.html">Home</a></li><li><a class="lien" href="cgu.html">Terms of use</a></li><li><a class="lien" href="suppression.html">Delete my account</a></li><li><a class="lien" href="#contenu">Top of text</a></li></ul>
+    <ul><li><a class="lien" href="mailto:support@elmariniapp.com">Write to support ↗</a></li><li>EL MARINI APP</li></ul>
+  </div>
+  <nav class="langues"><a class="lien" href="../confidentialite.html" lang="fr" hreflang="fr">Français</a><a class="lien" href="../en/confidentialite.html" lang="en" hreflang="en" aria-current="page">English</a><a class="lien" href="../nl/confidentialite.html" lang="nl" hreflang="nl">Nederlands</a><a class="lien" href="../es/confidentialite.html" lang="es" hreflang="es">Español</a><a class="lien" href="../it/confidentialite.html" lang="it" hreflang="it">Italiano</a><a class="lien" href="../de/confidentialite.html" lang="de" hreflang="de">Deutsch</a><a class="lien" href="../ar/confidentialite.html" lang="ar" hreflang="ar">العربية</a><a class="lien" href="../pt/confidentialite.html" lang="pt" hreflang="pt">Português</a></nav>
+  <svg class="marque" role="img" aria-label="Bledna" viewBox="0 0 960 260"><text x="0" y="240">Bledna</text></svg>
+</footer>
+<script>
+(() => {
+  const calme = matchMedia('(prefers-reduced-motion: reduce)');
+  const tous = s => [...document.querySelectorAll(s)];
+  // Le nom occupe exactement toute la largeur, sans déformation.
+  const caler = () => tous('.marque').forEach(s => { const t = s.querySelector('text'), b = t.getBBox(); s.setAttribute('viewBox', b.x + ' 8 ' + b.width + ' 240'); });
+  (document.fonts?.ready || Promise.resolve()).then(() => { caler(); document.body.classList.add('pret'); });
+  const decouper = (el, cls) => { el.setAttribute('aria-label', el.textContent); el.innerHTML = el.textContent.split(' ').map(m => cls === 'm' ? '<span class="m" aria-hidden="true">' + m + '</span>' : '<span class="mo" aria-hidden="true"><span>' + m + '</span></span>').join(' '); };
+  tous('.mots').forEach(el => decouper(el, 'mo'));
+  const phrase = document.querySelector('.manifeste p'); decouper(phrase, 'm');
+  tous('.mots .mo>span').forEach(s => { const i = [...s.closest('.mots').querySelectorAll('.mo>span')].indexOf(s); s.style.transitionDelay = i * 70 + 'ms'; });
+  const voir = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); voir.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+  tous('.rise,.mots').forEach(el => voir.observe(el));
+
+  const menu = document.getElementById('menu'), ouvrir = document.getElementById('ouvrir'), fermer = menu.querySelector('.fermer');
+  const basculer = o => { menu.classList.toggle('ouvert', o); ouvrir.setAttribute('aria-expanded', o); document.body.classList.toggle('fige', o); };
+  ouvrir.onclick = () => { basculer(true); setTimeout(() => fermer.focus(), 60); };
+  fermer.onclick = () => { basculer(false); ouvrir.focus(); };
+  tous('.menu a').forEach((a, i) => { a.style.transitionDelay = 120 + i * 45 + 'ms'; a.addEventListener('click', () => basculer(false)); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('ouvert')) fermer.onclick(); });
+
+  const barre = document.querySelector('.barre'), tete = document.querySelector('.ouverture');
+  const bande = document.querySelector('.bande'), cartes = bande.querySelector('.cartes'), mots = tous('.manifeste .m');
+  const liens = tous('.menu ol a'), sections = liens.map(a => document.querySelector(a.hash)), ici = document.getElementById('ici');
+  const large = matchMedia('(min-width:60rem) and (prefers-reduced-motion: no-preference)');
+  let course = 0, cible = 0, x = 0, tourne = false;
+  const mesurer = () => { course = large.matches ? Math.max(0, cartes.scrollWidth - innerWidth) : 0; bande.style.height = course ? innerHeight + course + 'px' : ''; if (!course) cartes.style.transform = ''; suivre(); };
+  // Inertie : la bande rejoint sa position au lieu de la suivre au pixel.
+  const glisser = () => { x += (cible - x) * .12; if (Math.abs(cible - x) < .3) { x = cible; tourne = false; } else requestAnimationFrame(glisser); if (course) cartes.style.transform = 'translate3d(' + (document.dir === 'rtl' ? x : -x) + 'px,0,0)'; };
+  const suivre = () => {
+    barre.classList.toggle('pleine', tete.getBoundingClientRect().bottom < 60);
+    cible = Math.min(course, Math.max(0, -bande.getBoundingClientRect().top));
+    if (!tourne && course) { tourne = true; requestAnimationFrame(glisser); }
+    const r = phrase.getBoundingClientRect(), p = (innerHeight * .85 - r.top) / (r.height + innerHeight * .25);
+    mots.forEach((m, i) => m.classList.toggle('lu', i < p * mots.length));
+    let n = -1; sections.forEach((s, i) => { if (s.getBoundingClientRect().top <= innerHeight * .4) n = i; });
+    liens.forEach((a, i) => i === n ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+    ici.textContent = n < 0 ? '' : liens[n].querySelector('span').textContent;
+  };
+  addEventListener('scroll', suivre, { passive: true });
+  addEventListener('resize', () => { caler(); mesurer(); });
+  (document.fonts?.ready || Promise.resolve()).then(mesurer);
+
+  tous('details').forEach(d => {
+    const tete = d.querySelector('summary'), corps = d.querySelector('.body'); let anim;
+    tete.addEventListener('click', e => {
+      if (calme.matches) return;
+      e.preventDefault();
+      const o = !d.open || d.dataset.ferme === '1', depart = d.open ? corps.offsetHeight : 0;
+      anim?.cancel(); d.open = true; d.dataset.ferme = o ? '' : '1';
+      anim = corps.animate({ height: [depart + 'px', (o ? corps.scrollHeight : 0) + 'px'] }, { duration: 600, easing: 'cubic-bezier(.16,1,.3,1)' });
+      anim.onfinish = () => { if (!o) d.open = false; d.dataset.ferme = ''; mesurer(); };
+    });
+  });
+  addEventListener('beforeprint', () => tous('details').forEach(d => d.open = true));
+})();
+</script>
+</body>
+</html>
