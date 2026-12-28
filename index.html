@@ -1,51 +1,497 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bledna — notre bled, où que tu vives</title><meta name="description" content="La communauté des Marocains du monde : entraide, démarches, directs, professionnels vérifiés et vie de famille.">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"></head><body>
-<header><div class="wrap"><img src="assets/logo.svg" alt=""><b>Bledna</b>
-<nav><a class="opt" href="index.html#application">L'application</a><a class="opt" href="index.html#engagements">Engagements</a><a href="confidentialite.html">Confidentialité</a></nav></div></header>
+<html lang="fr" dir="ltr" data-page-lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Bledna — l'application gratuite des Marocains vivant à l'étranger : services essentiels, professionnels vérifiés, communauté, lives et Atlas, ton guide.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<title>Bledna — Le Maroc, où que tu vives</title>
+<noscript></noscript>
+<link rel="stylesheet" href="vitrine.css">
+<link rel="stylesheet" href="assets/fonts/muse-fonts.css"></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="flag-ma" viewbox="0 0 60 40">
+<rect width="60" height="40" fill="#c1272d"></rect>
+<polygon points="30.00,10.50 35.58,27.69 20.96,17.06 39.04,17.06 24.42,27.69" fill="none" stroke="#006233" stroke-width="2.1" stroke-linejoin="miter"></polygon>
+</symbol>
+</defs></svg>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
 
-<main>
-<div class="hero"><svg class="zel" viewBox="-500 -500 1000 1000" aria-hidden="true" fill="none" stroke="#e9b949" stroke-width="1.4"><g transform="rotate(0) translate(0 -120)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(45) translate(0 -120)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(90) translate(0 -120)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(135) translate(0 -120)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(180) translate(0 -120)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(225) translate(0 -120)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(270) translate(0 -120)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(315) translate(0 -120)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><circle r="120"/><g transform="rotate(0) translate(0 -230)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(30) translate(0 -230)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(60) translate(0 -230)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(90) translate(0 -230)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(120) translate(0 -230)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(150) translate(0 -230)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(180) translate(0 -230)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(210) translate(0 -230)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(240) translate(0 -230)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(270) translate(0 -230)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(300) translate(0 -230)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(330) translate(0 -230)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><circle r="230"/><g transform="rotate(0) translate(0 -340)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(22.5) translate(0 -340)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(45) translate(0 -340)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(67.5) translate(0 -340)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(90) translate(0 -340)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(112.5) translate(0 -340)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(135) translate(0 -340)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(157.5) translate(0 -340)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(180) translate(0 -340)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(202.5) translate(0 -340)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(225) translate(0 -340)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(247.5) translate(0 -340)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(270) translate(0 -340)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(292.5) translate(0 -340)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(315) translate(0 -340)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(337.5) translate(0 -340)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><circle r="340"/><g transform="rotate(0) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(18) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(36) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(54) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(72) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(90) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(108) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(126) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(144) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(162) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(180) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(198) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(216) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(234) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(252) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(270) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(288) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(306) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(324) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><g transform="rotate(342) translate(0 -450)"><rect x="-34" y="-34" width="68" height="68"/><rect x="-34" y="-34" width="68" height="68" transform="rotate(45)"/></g><circle r="450"/></svg><canvas aria-hidden="true"></canvas><div class="wrap">
-<div><span class="pill"><i></i>Bientôt sur Android</span>
-<h1><span><em style="--d:.05s">Notre bled,</em></span><span><em style="--d:.18s">où que</em></span><span><em class="g" style="--d:.31s">tu vives.</em></span></h1>
-<p class="lead">Bledna rassemble les Marocains du monde : on s'entraide, on suit ses démarches, on garde le lien avec sa ville et sa famille.</p>
-<div class="cta"><a class="btn gold" href="#application">Découvrir l'application</a><a class="btn line" href="#engagements">Nos engagements</a></div>
-<p class="ar" lang="ar" dir="rtl">بلادنا فين ما كنتي</p></div>
-<div class="orbit"><svg viewBox="0 0 500 500" aria-label="Emblème Bledna : une étoile verte au cœur d'un globe entouré de ses membres" role="img">
-<g fill="none" stroke="#fff7ea" stroke-width="2" opacity=".75">
-<circle class="draw" pathLength="1" cx="250" cy="250" r="162"/><ellipse class="draw" pathLength="1" style="--d:.2s" cx="250" cy="250" rx="82" ry="162"/><ellipse class="draw" pathLength="1" style="--d:.4s" cx="250" cy="250" rx="162" ry="63"/></g>
-<circle class="draw" pathLength="1" style="--d:.3s" cx="250" cy="250" r="178" fill="none" stroke="#e9b949" stroke-width="5"/>
-<path class="draw" pathLength="1" style="--d:.8s" d="M288.5 237.5L327 356L125 210L375 210L173 356L250 119Z" fill="none" stroke="#e9b949" stroke-width="28"/>
-<path class="draw" pathLength="1" style="--d:1s" d="M288.5 237.5L327 356L125 210L375 210L173 356L250 119Z" fill="none" stroke="#006b3f" stroke-width="20"/>
-<circle cx="250" cy="250" r="226" fill="none" stroke="#e9b94955" stroke-width="1.5" stroke-dasharray="3 9"/>
-<g class="turn"><g transform="translate(250 24)"><g class="back"><circle r="25" fill="#fff7ea"/><circle cy="-7" r="7" fill="#b3121e"/><path d="M-13 14c0-9 6-13 13-13s13 4 13 13z" fill="#b3121e"/></g></g><g transform="translate(465 180)"><g class="back"><circle r="25" fill="#fff7ea"/><circle cy="-7" r="7" fill="#b3121e"/><path d="M-13 14c0-9 6-13 13-13s13 4 13 13z" fill="#b3121e"/></g></g><g transform="translate(383 433)"><g class="back"><circle r="25" fill="#fff7ea"/><circle cy="-7" r="7" fill="#b3121e"/><path d="M-13 14c0-9 6-13 13-13s13 4 13 13z" fill="#b3121e"/></g></g><g transform="translate(117 433)"><g class="back"><circle r="25" fill="#fff7ea"/><circle cy="-7" r="7" fill="#b3121e"/><path d="M-13 14c0-9 6-13 13-13s13 4 13 13z" fill="#b3121e"/></g></g><g transform="translate(35 180)"><g class="back"><circle r="25" fill="#fff7ea"/><circle cy="-7" r="7" fill="#b3121e"/><path d="M-13 14c0-9 6-13 13-13s13 4 13 13z" fill="#b3121e"/></g></g></g></svg>
-<div class="chip" style="left:-4%;top:-7%;--d:0s">Échanges<small>Questions et réponses publiques</small></div>
-<div class="chip" style="right:-2%;top:47%;--d:-2s">En direct<small>Lives de la communauté</small></div>
-<div class="chip" style="left:4%;bottom:9%;--d:-4s">Ta ville<small>Météo et taux du jour</small></div></div>
-</div></div>
-<div class="band" aria-hidden="true"><div><span>Agadir</span><span>Paris</span><span>Casablanca</span><span>Bruxelles</span><span>Rabat</span><span>Amsterdam</span><span>Marrakech</span><span>Madrid</span><span>Tanger</span><span>Milan</span><span>Fès</span><span>Montréal</span><span>Agadir</span><span>Paris</span><span>Casablanca</span><span>Bruxelles</span><span>Rabat</span><span>Amsterdam</span><span>Marrakech</span><span>Madrid</span><span>Tanger</span><span>Milan</span><span>Fès</span><span>Montréal</span></div></div>
+<header>
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="Bledna — haut de page" data-i18n-aria="brandAria">Bledna<i aria-hidden="true"></i></a>
+    <nav aria-label="Navigation principale" data-i18n-aria="mainNavAria">
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#pros" data-i18n="navPros">Pros vérifiés</a>
+      <a href="#echanges" data-i18n="navLive">Échanges live</a>
+      <a href="#atlas" data-i18n="navAtlas">Atlas</a>
+      <a href="#patrimoine" data-i18n="navHeritage">Patrimoine</a>
+      <a href="#marhaba">Marhaba</a><a href="#confidentialite" data-i18n="navPrivacy">Confidentialité</a>
+    </nav>
+    <div class="header-actions">
+      <select class="lang-select" id="langSelectHeader" aria-label="Choisir la langue" data-i18n-aria="chooseLanguage"><option value="fr" lang="fr" selected>Français</option><option value="en" lang="en">English</option><option value="nl" lang="nl">Nederlands</option><option value="es" lang="es">Español</option><option value="it" lang="it">Italiano</option><option value="de" lang="de">Deutsch</option><option value="ar" lang="ar">العربية</option><option value="pt" lang="pt">Português</option></select>
+    <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" data-i18n-aria="openMenu" aria-expanded="false" aria-controls="menu">
+      <svg width="28" height="28" viewbox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7h18M3 12h12M3 17h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+    </button>
+    </div>
+  </div>
+</header>
 
-<section id="application"><div class="wrap">
-<p class="kicker rv">L'application</p><h2 class="rv">Tout ce qui te relie au pays, au même endroit.</h2>
-<p class="sub rv">Pensée pour celles et ceux qui vivent loin, et pour leurs proches.</p>
-<div class="grid">
-<article class="card rv wide dark" style="--d:0s"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div><h3>Échanges</h3><p>Pose ta question, partage ton expérience, réponds par écrit, en vocal, avec des photos ou un PDF. Tout est public et modéré : pas de messagerie privée, pour éviter les arnaques.</p></article>
-<article class="card rv wide" style="--d:0.1s"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M6.3 6.3a8 8 0 0 0 0 11.4M17.7 6.3a8 8 0 0 1 0 11.4"/></svg></div><h3>Lives</h3><p>Des directs vidéo animés par des membres autorisés, avec commentaires, réactions, un invité et la modération. Rien n'est enregistré.</p></article>
-<article class="card rv " style="--d:0s"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Professionnels</h3><p>Un annuaire de professionnels, contrôlés avant de recevoir leur badge.</p></article>
-<article class="card rv green" style="--d:0.1s"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 19c0-3 2-5 5-5s5 2 5 5M14 18c0-2 1-4 3-4s4 1 4 4"/></svg></div><h3>Ma famille</h3><p>Un espace privé sur invitation pour les échéances et les tâches des proches.</p></article>
-<article class="card rv " style="--d:0.2s"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 16 0 8 8 0 0 0-16 0"/><path d="M4 12h16M12 4c3 3 3 13 0 16-3-3-3-13 0-16"/></svg></div><h3>Au quotidien</h3><p>Météo de grandes villes marocaines, taux de change, TV et radios officielles.</p></article>
-</div></div></section>
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu-top">
+    <span class="brand">Bledna<i aria-hidden="true"></i></span>
+    <button class="menu-close" id="menuClose" type="button" aria-label="Fermer le menu" data-i18n-aria="closeMenu">✕</button>
+  </div>
+  <nav aria-label="Menu" data-i18n-aria="menuAria">
+    <a href="#services"><small>01</small><span data-i18n="navServices">Services</span></a>
+    <a href="#pros"><small>02</small><span data-i18n="navPros">Pros vérifiés</span></a>
+    <a href="#echanges"><small>03</small><span data-i18n="navLive">Échanges live</span></a>
+    <a href="#atlas"><small>04</small><span data-i18n="navAtlas">Atlas</span></a>
+    <a href="#patrimoine"><small>05</small><span data-i18n="navHeritage">Patrimoine</span></a>
+    <a href="#confidentialite"><small>06</small><span data-i18n="navPrivacy">Confidentialité</span></a>
+  <a href="#marhaba"><small>07</small><span>Marhaba</span></a></nav>
+  <div class="menu-lang">
+    <span data-i18n="languageLabel">Langue</span>
+    <select class="lang-select" id="langSelectMenu" aria-label="Choisir la langue" data-i18n-aria="chooseLanguage"><option value="fr" lang="fr" selected>Français</option><option value="en" lang="en">English</option><option value="nl" lang="nl">Nederlands</option><option value="es" lang="es">Español</option><option value="it" lang="it">Italiano</option><option value="de" lang="de">Deutsch</option><option value="ar" lang="ar">العربية</option><option value="pt" lang="pt">Português</option></select>
+  </div>
+  <div class="menu-foot">
+    <a href="mailto:support@elmariniapp.com">support@elmariniapp.com</a>
+    <span>EL MARINI APP</span>
+  </div>
+</div>
 
-<section class="promise" id="engagements"><div class="wrap">
-<p class="kicker rv">Nos engagements</p><h2 class="rv">Une communauté où l'on se sent chez soi.</h2>
-<ol>
-<li class="rv" style="--d:0s"><b>01</b><h3>Gratuite pour les membres</h3><p>L'application est gratuite. Aucune offre payante n'est ouverte à ce jour, et tout contenu sponsorisé est étiqueté.</p></li><li class="rv" style="--d:0.06s"><b>02</b><h3>Aucune vente de données</h3><p>Tes informations servent à faire fonctionner Bledna, pas à être revendues.</p></li><li class="rv" style="--d:0.12s"><b>03</b><h3>Protégée des arnaques</h3><p>Coordonnées, liens de paiement et demandes d'argent sont bloqués dans les échanges publics.</p></li><li class="rv" style="--d:0.18s"><b>04</b><h3>Tu restes libre</h3><p>La newsletter est décochée par défaut, et tu peux demander la suppression de ton compte depuis l'application.</p></li>
-</ol></div></section>
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-eyebrow">
+      <span class="welcome"><svg class="flag-ma" width="45" height="30" role="img" aria-label="Drapeau du Maroc" data-i18n-aria="flagAlt"><use href="#flag-ma"></use></svg><span data-i18n-html="welcomeHtml">Assalam Aleykoum <span class="dot">●</span> Bienvenue chez toi</span></span>
+      <span data-i18n="appLine">L'application des Marocains vivant à l'étranger</span>
+    </div>
+    <h1 id="heroTitle" aria-label="Bledna">Bledna<span class="pt">.</span></h1>
+    <div class="hero-sub">
+      <p class="hero-tag" data-i18n-html="heroTagHtml">Le Maroc, <em>où que</em><br>tu <span class="g">vives.</span></p>
+      <div class="hero-side">
+        <p data-i18n="heroSide">Services essentiels, professionnels vérifiés, communauté et lives : tout ce qui relie les Marocains de l'étranger à leur bled, dans une seule application gratuite.</p>
+        <div class="cta-row">
+          <a class="btn btn--solid" data-magnetic href="#apercu" data-i18n-html="discoverHtml">Découvrir Bledna <span class="arr" aria-hidden="true">↓</span></a>
+          <a class="btn btn--ghost" data-magnetic href="#confidentialite" data-i18n="navPrivacy">Confidentialité</a>
+        </div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img class="parallax" src="assets/famille-arrivee-maroc.webp" alt="Famille marocaine vivant à l'étranger arrivant au Maroc avec ses valises, devant une porte bleue et verte, ville blanche en arrière-plan" data-i18n-alt="heroAlt" width="2048" height="1152" fetchpriority="high" decoding="async">
+      <figcaption><i aria-hidden="true"></i><span data-i18n="heroCaption">Le retour au bled, en famille</span></figcaption>
+    </figure>
+  </div>
 
-<section class="end"><div class="wrap"><img class="rv" src="assets/logo.svg" alt="Bledna"><h2 class="rv">Marhaba bik.</h2>
-<p class="sub rv">Une question, une idée, un partenariat ? Écris-nous.</p><a class="btn rv" href="mailto:support@elmariniapp.com">support@elmariniapp.com</a></div></section>
-</main>
-<footer><div class="wrap"><b>Bledna · EL MARINI APP</b><a href="cgu.html">Conditions d'utilisation</a><a href="confidentialite.html">Confidentialité</a><a href="suppression.html">Supprimer mon compte</a><a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a>
-<nav class="langs" aria-label="Langues"><a href="index.html" lang="fr" hreflang="fr" aria-current="page">Français</a><a href="en/index.html" lang="en" hreflang="en">English</a><a href="nl/index.html" lang="nl" hreflang="nl">Nederlands</a><a href="es/index.html" lang="es" hreflang="es">Español</a><a href="it/index.html" lang="it" hreflang="it">Italiano</a><a href="de/index.html" lang="de" hreflang="de">Deutsch</a><a href="ar/index.html" lang="ar" hreflang="ar">العربية</a><a href="pt/index.html" lang="pt" hreflang="pt">Português</a></nav></div></footer>
-<script src="app.js"></script></body></html>
+
+  <!-- SERVICES -->
+  <section class="app-preview" id="apercu"><div class="app-preview-copy"><p class="sec-label" data-i18n="previewLabel">L’APPLICATION EN IMAGES</p><h2 data-i18n-html="previewTitleHtml">Ton bled,<br><em>dans ta poche.</em></h2><p class="intro" data-i18n="previewLead">Retrouve les services du quotidien et l’annuaire professionnel dans une interface pensée pour les Marocains du monde.</p><a class="btn btn--ghost" href="#services" data-i18n-html="discoverHtml">Découvrir Bledna <span class="arr" aria-hidden="true">↓</span></a><p class="app-preview-note" data-i18n="previewNote">Captures réelles de la version testée sur Android, décembre 2026. La météo et le taux de change sont ceux de la capture.</p></div><div class="app-preview-phones"><figure class="phone-figure phone-home"><button type="button" class="phone-frame" data-screen="previewHome" data-i18n-aria="previewZoom" aria-label="Agrandir la capture"><img src="assets/apercu-accueil.webp" data-i18n-alt="previewHome" alt="Accueil" width="690" height="1536" loading="lazy" decoding="async"></button><figcaption><span class="phone-index">01</span><span data-i18n="previewHome">Accueil</span></figcaption></figure><figure class="phone-figure phone-pros"><button type="button" class="phone-frame" data-screen="previewPros" data-i18n-aria="previewZoom" aria-label="Agrandir la capture"><img src="assets/apercu-pros.webp" data-i18n-alt="previewPros" alt="Annuaire Pros" width="720" height="1602" loading="lazy" decoding="async"></button><figcaption><span class="phone-index">02</span><span data-i18n="previewPros">Annuaire Pros</span></figcaption></figure></div></section><section class="block services" id="services">
+    <span id="application" class="legacy-anchor"></span><p class="sec-label reveal" data-i18n="servicesLabel">Les services essentiels</p>
+    <h2 class="reveal" data-i18n-html="servicesTitleHtml">Tout le bled,<br><em>huit portes</em> d'entrée.</h2>
+    <p class="intro reveal" data-i18n="servicesIntro">Huit services pensés pour la vie réelle des Marocains de l'étranger : préparer, gérer, revenir, s'installer — avec des guides clairs et des professionnels vérifiés.</p>
+    <div class="svc-list">
+      <div class="svc"><span class="num">01</span><h3 data-i18n="svc1Title">Démarches</h3><p data-i18n="svc1Desc">Papiers et administrations, guidés pas à pas, sans te perdre dans les formulaires.</p><span class="ico" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"></path><path d="M14 3v4h4M10 12h5M10 16h5"></path></svg></span></div>
+      <div class="svc"><span class="num">02</span><h3 data-i18n="svc2Title">Immobilier</h3><p data-i18n="svc2Desc">Acheter, louer ou gérer ton bien au Maroc, avec des professionnels vérifiés.</p><span class="ico" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7"></path><path d="M6 10v10h12V10"></path><path d="M10 20v-5h4v5"></path></svg></span></div>
+      <div class="svc"><span class="num">03</span><h3 data-i18n="svc3Title">Argent</h3><p data-i18n="svc3Desc">Taux de change et repères clairs pour ton argent entre deux pays.</p><span class="ico" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="6"></circle><path d="M14.5 5.5A6 6 0 1 1 9 20.9"></path><path d="M9 6v6M7 8h4"></path></svg></span></div>
+      <div class="svc"><span class="num">04</span><h3 data-i18n="svc4Title">Voyage</h3><p data-i18n="svc4Desc">Préparer ton retour : météo des villes que tu choisis et services sur place.</p><span class="ico" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12 21 4l-6 16-3.5-6.5L3 12z"></path><path d="M11.5 13.5 21 4"></path></svg></span></div>
+      <div class="svc"><span class="num">05</span><h3 data-i18n="svc5Title">Santé</h3><p data-i18n="svc5Desc">Trouver des professionnels de santé vérifiés, pour toi et pour tes proches.</p><span class="ico" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v5a4 4 0 0 0 8 0V3"></path><path d="M6 3H4.5M14 3h1.5"></path><path d="M10 12v3a5 5 0 0 0 5 5h1a4 4 0 0 0 4-4v-1"></path><circle cx="20" cy="11" r="2"></circle></svg></span></div>
+      <div class="svc"><span class="num">06</span><h3 data-i18n="svc6Title">Famille</h3><p data-i18n="svc6Desc">Un espace famille chiffré et des rappels pour ne rien oublier, des deux côtés.</p><span class="ico" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"></circle><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"></path><circle cx="17" cy="9" r="2.6"></circle><path d="M15.5 15.2c2.4.2 4.3 1.9 4.9 4.8"></path></svg></span></div>
+      <div class="svc"><span class="num">07</span><h3 data-i18n="svc7Title">Patrimoine</h3><p data-i18n="svc7Desc">Suivre tes biens et tes projets au Maroc, en toute clarté.</p><span class="ico" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="14" r="4.5"></circle><path d="M11.2 10.8 20 2M16.5 5.5l3 3M13.8 8.2l2.4 2.4"></path></svg></span></div>
+      <div class="svc"><span class="num">08</span><h3 data-i18n="svc8Title">S'installer</h3><p data-i18n="svc8Desc">Revenir vivre au Maroc : les étapes essentielles, dans le bon ordre.</p><span class="ico" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="m15.5 8.5-2 5-5 2 2-5z"></path></svg></span></div>
+    </div>
+  </section>
+
+  <!-- PROS -->
+  <section class="block" id="pros">
+    <div class="split">
+      <figure class="reveal-img"><img class="parallax" src="assets/professionnels-verifies.webp" alt="Professionnels vérifiés au travail dans un bureau lumineux au Maroc : démarches, immobilier et santé, avec un stéthoscope" data-i18n-alt="prosAlt" width="2048" height="1152" loading="lazy" decoding="async"></figure>
+      <div>
+        <p class="sec-label reveal" data-i18n="prosLabel">Annuaire vérifié</p>
+        <h2 class="reveal" data-i18n-html="prosTitleHtml">Vérifiés.<br><span class="g">Vraiment.</span></h2>
+        <p class="intro reveal" data-i18n="prosIntro">Trouver un professionnel de confiance depuis l'étranger, c'est le cœur de Bledna. Chaque fiche est contrôlée avant d'apparaître.</p>
+        <ul class="checks reveal">
+          <li><span class="tick" aria-hidden="true"><svg width="15" height="15" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"></path></svg></span><span data-i18n-html="check1Html"><b>Zéro faux pro.</b> Aucune fiche inventée pour remplir l'annuaire.</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="15" height="15" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"></path></svg></span><span data-i18n-html="check2Html"><b>Zéro faux avis, zéro fausse note.</b> La confiance ne s'achète pas.</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="15" height="15" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"></path></svg></span><span data-i18n-html="check3Html"><b>Le badge se mérite.</b> Bledna vérifie avant d'afficher « Pro vérifié » ; un abonnement ne le donne jamais.</span></li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn--solid" data-magnetic href="#cercle" data-i18n-html="joinCircleHtml">Rejoindre le cercle <span class="arr" aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="cercle reveal" id="cercle">
+      <p class="sec-label" data-i18n="joinCircle">Rejoindre le cercle</p>
+      <h3 data-i18n-html="circleTitleHtml">Professionnel ?<br>Voici comment entrer.</h3>
+      <p class="cercle-intro" data-i18n="circleIntro">Le cercle, c'est l'annuaire des pros vérifiés de Bledna. Pas d'inscription automatique sur cette page : tout commence par un e-mail, et Bledna vérifie avant d'afficher quoi que ce soit.</p>
+      <ol class="cercle-steps">
+        <li><span class="n" aria-hidden="true">1</span><div><b data-i18n="step1Title">Écris-nous</b><p data-i18n-html="step1BodyHtml">Ton métier, ta ville et ton activité, à <a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a>.</p></div></li>
+        <li><span class="n" aria-hidden="true">2</span><div><b data-i18n="step2Title">Bledna vérifie</b><p data-i18n="step2Body">Chaque fiche est contrôlée avant d'apparaître. Le badge « Pro vérifié » se mérite, il ne s'achète jamais.</p></div></li>
+        <li><span class="n" aria-hidden="true">3</span><div><b data-i18n="step3Title">Tu deviens visible</b><p data-i18n="step3Body">Les offres de visibilité professionnelle ne sont pas encore ouvertes. Bledna reste gratuite pour les membres.</p></div></li>
+      </ol>
+      <div class="cta-row">
+        <a class="btn btn--solid" data-magnetic id="writeBledna" data-i18n-html="writeHtml" href="mailto:support@elmariniapp.com">Écrire à Bledna <span class="arr" aria-hidden="true">↗</span></a>
+        <button class="btn btn--ghost" type="button" id="copyEmail" data-i18n="copyEmail">Copier l'adresse e-mail</button>
+      </div>
+      <p class="cercle-note" id="copyEmailNote" aria-live="polite" data-i18n="copyNote">Si ton application e-mail ne s'ouvre pas, copie l'adresse et écris-nous depuis ta messagerie habituelle.</p>
+    </div>
+  </section>
+
+
+  <!-- ÉCHANGES LIVE -->
+  <section class="block" id="echanges">
+    <p class="sec-label reveal" data-i18n="liveLabel">Échanges &amp; lives</p>
+    <h2 class="reveal" data-i18n-html="liveTitleHtml">Échanges <em>live.</em></h2>
+    <p class="intro reveal" data-i18n="liveIntro">Des salons par ville et par sujet, des messages vocaux, la traduction en un toucher et des lives pour poser tes questions en direct. Et la darija à écouter, phrase par phrase, pour toi et tes enfants. Essaie tout, ici même.</p>
+    <span class="demo-badge reveal"><i aria-hidden="true"></i><span data-i18n="demoBadge">Démonstration — tous les messages ci-dessous sont des exemples</span></span>
+
+    <div class="rooms reveal" role="group" aria-label="Choisir un salon d'échanges" data-i18n-aria="roomsAria">
+      <button class="room-btn" type="button" aria-pressed="true" data-room="casablanca"><i aria-hidden="true"></i><span data-i18n="cityCasablanca">Casablanca</span> <small data-i18n="topicReturn">Retour au bled</small></button>
+      <button class="room-btn" type="button" aria-pressed="false" data-room="rabat"><i aria-hidden="true"></i><span data-i18n="cityRabat">Rabat</span> <small data-i18n="topicAdmin">Démarches</small></button>
+      <button class="room-btn" type="button" aria-pressed="false" data-room="marrakech"><i aria-hidden="true"></i><span data-i18n="cityMarrakech">Marrakech</span> <small data-i18n="topicRealEstate">Immobilier</small></button>
+      <button class="room-btn" type="button" aria-pressed="false" data-room="tanger"><i aria-hidden="true"></i><span data-i18n="cityTangier">Tanger</span> <small data-i18n="topicTravel">Voyage</small></button>
+    </div>
+
+    <div class="live-grid">
+      <div class="panel reveal">
+        <div class="panel-head">
+          <div>
+            <h3 id="roomTitle">Casablanca · Retour au bled</h3>
+            <p data-i18n="roomSubtitle">Salon public · modéré · exemples de démonstration</p>
+          </div>
+          <button class="mini-btn" id="echangesSound" type="button" aria-pressed="false" aria-label="Couper les sons de la démonstration">
+            <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7M18.4 5.6a9 9 0 0 1 0 12.8"></path></svg>
+            <span data-i18n="soundOn">Son activé</span>
+          </button>
+        </div>
+        <div class="thread" id="threadMessages" aria-live="polite"></div>
+      </div>
+
+      <div class="panel reveal">
+        <div class="live-screen" id="liveScreen">
+          <img class="poster" src="assets/communaute-live.webp" alt="Exemple de live Bledna : la communauté réunie autour d'un thé à la menthe" data-i18n-alt="liveAlt" width="2048" height="1152" loading="lazy" decoding="async">
+          <div class="cam-off-msg" aria-hidden="true">
+            <div><span class="avatar">H</span><p data-i18n="camOff">Caméra coupée</p><small data-i18n="hostDemo">Hôte — exemple de démonstration</small></div>
+          </div>
+          <div class="live-top">
+            <span class="live-badge"><i aria-hidden="true"></i>LIVE</span>
+            <span class="live-demo" data-i18n="liveDemo">Live de démonstration · exemples</span>
+          </div>
+          <div class="live-comments" id="liveComments" aria-hidden="true">
+            <p class="live-comment" data-i18n-html="liveComment1Html"><b>Exemple · Sara (Bruxelles)</b> — Assalam Aleykoum tout le monde !</p>
+            <p class="live-comment" data-i18n-html="liveComment2Html"><b>Exemple · Mehdi (Lyon)</b> — Je rentre cet été incha'Allah, je prends des notes.</p>
+            <p class="live-comment" data-i18n-html="liveComment3Html"><b>Exemple · Khadija (Montréal)</b> — Merci pour les conseils démarches !</p>
+          </div>
+          <div class="guest-tile" id="guestTile" aria-hidden="true">
+            <div><span class="avatar">I</span><b data-i18n="guestMounted">Invité monté</b><small data-i18n="exampleDemo">Exemple de démonstration</small></div>
+          </div>
+        </div>
+        <div class="live-controls" role="group" aria-label="Contrôles du live de démonstration" data-i18n-aria="liveControlsAria">
+          <button class="ctrl-btn" id="micBtn" type="button" aria-pressed="false">
+            <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"></path></svg>
+            <span data-i18n="micOn">Micro activé</span>
+          </button>
+          <button class="ctrl-btn" id="camBtn" type="button" aria-pressed="false">
+            <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="12.5" height="11" rx="2.5"></rect><path d="m15.5 10.5 5.5-3v9l-5.5-3"></path></svg>
+            <span data-i18n="camOn">Caméra activée</span>
+          </button>
+          <button class="ctrl-btn guest" id="guestBtn" type="button" aria-pressed="false">
+            <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="8" r="3.4"></circle><path d="M4 20c.6-3.4 3-5.4 6-5.4s5.4 2 6 5.4"></path><path d="M18.5 5v6M15.5 8h6"></path></svg>
+            <span data-i18n="guestUp">Faire monter un invité</span>
+          </button>
+        </div>
+        <p class="live-status" id="liveStatus" aria-live="polite">Live de démonstration : micro et caméra activés, aucun invité monté pour l'instant.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATLAS -->
+  <section class="block" id="atlas">
+    <div class="atlas-grid">
+      <div class="atlas-stage reveal" id="atlasStage" data-state="idle">
+        <div class="atlas-ring" aria-hidden="true"></div>
+        <svg class="atlas-ring-svg" viewbox="0 0 100 100" aria-hidden="true"><circle class="arc" cx="50" cy="50" r="48.6"></circle></svg>
+        <div class="atlas-shadow" aria-hidden="true"></div>
+        <button class="atlas-bot" id="atlasBot" type="button" aria-label="Atlas, le robot guide de Bledna — passe ta souris ou ton doigt sur lui, il réagit" data-i18n-aria="atlasBotAria">
+          <span class="bot-float" aria-hidden="true">
+            <span class="bot-spin">
+              <img class="bot-layer" src="assets/atlas-body.webp" alt="" width="900" height="900" loading="lazy" decoding="async">
+              <img class="bot-layer bot-arm-l" src="assets/atlas-arm-left.webp" alt="" width="900" height="900" loading="lazy" decoding="async">
+              <img class="bot-layer bot-arm-r" src="assets/atlas-arm-right.webp" alt="" width="900" height="900" loading="lazy" decoding="async">
+              <img class="bot-layer bot-star-glow" src="assets/atlas-star-glow.webp" alt="" width="900" height="900" loading="lazy" decoding="async">
+              <span class="bot-head">
+                <img class="bot-layer" src="assets/atlas-head.webp" alt="" width="900" height="900" loading="lazy" decoding="async">
+                <span class="bot-eye l"></span><span class="bot-eye r"></span>
+                <img class="bot-layer bot-highlight" src="assets/atlas-highlight.webp" alt="" width="900" height="900" loading="lazy" decoding="async">
+              </span>
+            </span>
+          </span>
+          <span class="bot-thought" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="bot-zzz" aria-hidden="true"><span>Z</span><span>Z</span><span>Z</span></span>
+        </button>
+        <button class="atlas-sound" id="atlasSound" type="button" aria-pressed="false" aria-label="Couper les sons d'Atlas">
+          <svg class="on" width="21" height="21" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7M18.4 5.6a9 9 0 0 1 0 12.8"></path></svg>
+          <svg class="off" width="21" height="21" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"></path><path d="m16 9 5 6M21 9l-5 6"></path></svg>
+        </button>
+        <p class="atlas-status" aria-hidden="true"><i></i><span id="atlasStatus" data-i18n="statusIdle">Atlas bouge tout seul — approche-toi de lui</span></p>
+      </div>
+      <div>
+        <p class="sec-label reveal" data-i18n="atlasLabel">Atlas, ton guide</p>
+        <h2 class="reveal" data-i18n-html="atlasTitleHtml">Atlas te montre<br><em>le chemin.</em></h2>
+        <p class="atlas-preview-label" data-i18n="atlasPreview">APERÇU INTERACTIF · EN DÉVELOPPEMENT</p><p class="intro reveal" data-i18n="atlasIntro">Atlas est le guide de Bledna en cours de développement. Découvre ici son aperçu interactif : il bouge et réagit à ta souris ou à ton doigt. Son objectif : t’orienter à partir des guides et sources de Bledna.</p>
+        <div class="bubble">
+          <p class="who">Atlas</p>
+          <p class="say" id="atlasSay" aria-live="polite" data-i18n="atlasGreeting">Assalam Aleykoum ! Je te présente Bledna : approche-toi de moi, je réagis.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- PATRIMOINE & INFRASTRUCTURES -->
+  <section class="block heritage" id="patrimoine">
+    <div class="heritage-head">
+      <div>
+        <p class="sec-label reveal" data-i18n="heritageLabel">Patrimoine marocain</p>
+        <h2 class="reveal" data-i18n-html="heritageTitleHtml">Le bled que<br>tu <span class="g">portes.</span></h2>
+      </div>
+      <p class="intro reveal" data-i18n="heritageIntro">Des médinas anciennes aux infrastructures nouvelles, le Maroc avance sans perdre son âme. C'est ce pays-là — celui de tes racines et de tes retours — que Bledna te garde tout près, où que tu vives.</p>
+    </div>
+
+    <div class="heritage-grid">
+      <figure class="heritage-card heritage-card--fes reveal-img">
+        <img class="parallax" src="assets/patrimoine-fes.webp" alt="Fès : les toits verts et les minarets de la médina sous un ciel bleu, vus depuis une terrasse fleurie" data-i18n-alt="fesAlt" width="2048" height="1152" loading="lazy" decoding="async">
+        <figcaption>
+          <p class="place"><span data-i18n="fes">Fès</span><small data-i18n="fesDesc">Les toits verts et les minarets de la médina.</small></p>
+          <span class="idx" aria-hidden="true">01</span>
+        </figcaption>
+      </figure>
+
+      <figure class="heritage-card heritage-card--meknes reveal-img">
+        <img class="parallax" src="assets/patrimoine-meknes.webp" alt="Meknès : la grande porte monumentale et les remparts dorés sous un ciel bleu" data-i18n-alt="meknesAlt" width="2048" height="1152" loading="lazy" decoding="async">
+        <figcaption>
+          <p class="place"><span data-i18n="meknes">Meknès</span><small data-i18n="meknesDesc">La grande porte et les remparts.</small></p>
+          <span class="idx" aria-hidden="true">02</span>
+        </figcaption>
+      </figure>
+
+      <figure class="heritage-card heritage-card--chefchaouen reveal-img">
+        <img class="parallax" src="assets/patrimoine-chefchaouen.webp" alt="Chefchaouen : une ruelle bleue fleurie, portes et murs peints en bleu, la montagne en arrière-plan" data-i18n-alt="chefAlt" width="2048" height="1152" loading="lazy" decoding="async">
+        <figcaption>
+          <p class="place"><span data-i18n="chef">Chefchaouen</span><small data-i18n="chefDesc">Les ruelles bleues, au pied de la montagne.</small></p>
+          <span class="idx" aria-hidden="true">03</span>
+        </figcaption>
+      </figure>
+
+      <figure class="heritage-card heritage-card--mouvement reveal-img">
+        <img class="parallax" src="assets/maroc-en-mouvement.webp" alt="Le Maroc en mouvement : un train à grande vitesse, un pont moderne, une tour nouvelle et le drapeau marocain au bord du fleuve" data-i18n-alt="movementAlt" width="2048" height="1152" loading="lazy" decoding="async">
+        <figcaption>
+          <p class="place"><span data-i18n="movement">Maroc en mouvement</span><small data-i18n="movementDesc">Train à grande vitesse, ponts et tours nouvelles : le pays que tu retrouveras à ton retour.</small></p>
+          <span class="idx" aria-hidden="true">04</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <p class="heritage-note reveal" data-i18n-html="heritageNoteHtml"><b>Ancien et nouveau, même bled.</b> Bledna relie les deux : tes racines, ta famille, et le Maroc qui se construit.</p>
+  </section>
+
+  <!-- BANDE CONFIANCE -->
+  <section class="block marhaba-strip" id="marhaba"><div class="marhaba-card"><div><p class="sec-label" data-i18n="marhabaLabel">VOYAGE · RETOUR AU MAROC</p><h2 data-i18n="marhabaHeading">Opération Marhaba.</h2><p class="intro" data-i18n="marhabaLead">Prépare ton voyage vers le Maroc : démarches, transport et assistance. Bledna est une application indépendante. Les dates officielles de la prochaine édition restent à confirmer.</p><a href="https://fm5.ma/fr/operations/operation-marhaba" target="_blank" rel="noopener noreferrer" class="btn btn--ghost" data-i18n="marhabaLink">Consulter la source officielle</a></div><figure class="marhaba-art"><img src="assets/marhaba-ferry.webp" width="1280" height="368" data-i18n-alt="marhabaAlt" loading="eager" decoding="async" alt="Illustration Bledna : traversée en ferry, valise, voiture et porte marocaine."></figure></div></section><div class="trust-band">
+    <span id="engagements" class="legacy-anchor"></span><p class="reveal" data-i18n-html="trustHtml"><span class="g">Gratuite</span> pour les Marocains du monde. Aucun achat ouvert à ce jour, aucune vente de données personnelles<span class="r">.</span></p>
+  </div>
+
+  <!-- CONFIDENTIALITE -->
+  <section id="legal" class="privacy unified-legal"><p class="sec-label" data-i18n="legalLabel">TRANSPARENCE ET CONFIANCE</p><h2 data-i18n="legalTitle">Tout savoir.</h2><p class="lead" data-i18n="legalLead">Nos engagements, tes droits et les règles de Bledna. Tous les documents sont ici, sans quitter cette page.</p><div class="legal-deck"><details id="confidentialite" class="legal-card"><summary><span class="legal-index" aria-hidden="true">01</span><span data-i18n="legalChapter" class="legal-heading">Politique de confidentialité</span><span class="legal-plus" aria-hidden="true">+</span></summary><div class="legal-copy" data-legal-doc="privacy" lang="fr" dir="ltr"><p class="legal-date">28 décembre 2026</p><p class="legal-intro">Nous gardons ce qu’il faut pour faire fonctionner Bledna et protéger sa communauté. Rien n’est vendu, et tu peux tout reprendre.</p><div class="privacy-facts"><div class="privacy-fact"><span>Données vendues</span><strong>0</strong><p>Aucune vente de données personnelles.</p></div><div class="privacy-fact"><span>Position GPS</span><strong>Jamais</strong><p>La météo suit les villes que tu choisis.</p></div><div class="privacy-fact"><span>Hébergement</span><strong>Paris</strong><p>Base de données et photos.</p></div><div class="privacy-fact"><span>Cookies sur ce site</span><strong>0</strong><p>Aucune mesure d’audience.</p></div><div class="privacy-fact"><span>Suppression</span><strong>7 jours</strong><p>Après ta demande, annulable pendant ce délai.</p></div><div class="privacy-fact"><span>Réponse</span><strong>1 mois</strong><p>Au plus, à toute demande sur tes droits.</p></div></div><section id="privacy-responsable"><h3>Responsable du traitement</h3><div class="contenu rise">
+  <div class="prose">
+    <p><b>EL MARINI APP</b> est responsable des traitements décrits sur cette page, pour l’application Bledna et ce site.</p>
+    <p>Contact : <a href="mailto:support@elmariniapp.com">support@elmariniapp.com</a>.</p>
+  </div>
+</div></section><section id="privacy-collecte"><h3>Données collectées</h3><div class="contenu rise">
+  <aside class="brief"><strong>En bref</strong><p>Uniquement ce qui sert à une fonction que tu utilises. Bledna ne demande pas ta position GPS.</p></aside>
+  <div class="prose">
+    <h3>Ton compte</h3>
+    <p>Nom ou pseudo, e-mail, photo de profil, ville d’origine et de résidence, langue.</p>
+    <h3>Météo, taux de change et services</h3>
+    <p>Bledna ne lit pas la géolocalisation de ton téléphone : la météo et les services s’appuient sur les villes que tu indiques ou choisis.</p>
+    <h3>Ce que tu publies</h3>
+    <ul>
+      <li>Messages, photos, commentaires de live, messages vocaux.</li>
+      <li>Signalements et demandes d’aide.</li>
+      <li>Pour les pros : les informations de leur fiche.</li>
+    </ul>
+    <h3>Données techniques</h3>
+    <p>Identifiant d’appareil pour les notifications, fuseau horaire du téléphone pour envoyer les rappels à la bonne heure, et données de sécurité.</p>
+    <div>
+      <details><summary>Caméra, micro et lives</summary><div class="body"><div>La caméra et le micro servent quand tu lances un live ou enregistres un message vocal. La vidéo et le son des lives ne sont pas enregistrés.</div></div></details>
+      <details><summary>Documents PDF et vocaux</summary><div class="body"><div>Un PDF est converti en images sur ton téléphone : seules ces images sont envoyées, jamais le fichier. L’équipe peut vérifier ces images et les vocaux avant leur publication.</div></div></details>
+      <details><summary>Espace famille</summary><div class="body"><div>Les textes de l’espace famille sont chiffrés sur ton téléphone : Bledna ne peut pas les lire, mais connaît les membres du foyer et les dates de rappel.</div></div></details>
+      <details><summary>Connexion avec Google</summary><div class="body"><div>Nous ne recevons que les informations nécessaires au compte : identifiant, nom, e-mail et, le cas échéant, photo. Nous ne publions jamais en ton nom et ne recevons pas ton mot de passe.</div></div></details>
+    </div>
+  </div>
+</div></section><section id="privacy-utilisation"><h3>Utilisation des données</h3><div class="contenu rise">
+  <aside class="brief"><strong>En bref</strong><p>Faire marcher l’application et protéger ses membres. La newsletter et les notifications, seulement si tu le veux.</p></aside>
+  <div class="prose">
+    <ul>
+      <li><b>Personnaliser</b> : ton compte, ta langue, tes villes, l’annuaire.</li>
+      <li><b>Faire fonctionner</b> le forum, les lives et l’espace famille.</li>
+      <li><b>Sécuriser</b> : modérer et lutter contre les arnaques.</li>
+      <li><b>Vérifier les pros</b> : Bledna vérifie avant d’afficher le badge « Pro vérifié » ; un abonnement ne le donne jamais.</li>
+      <li><b>T’informer</b> : les notifications et la newsletter que tu as choisies.</li>
+      <li><b>Respecter</b> nos obligations légales.</li>
+    </ul>
+    <h3>Bases légales (RGPD)</h3>
+    <dl class="rows">
+      <div><dt>Exécution du contrat</dt><dd>Compte et services</dd></div>
+      <div><dt>Intérêt légitime</dt><dd>Sécurité et modération</dd></div>
+      <div><dt>Consentement</dt><dd>Newsletter et notifications</dd></div>
+    </dl>
+    <h3>Newsletter</h3>
+    <p>Elle n’est envoyée qu’avec ton accord. Tu peux te désinscrire dans Profil ou par le lien présent dans chaque envoi.</p>
+  </div>
+</div></section><section id="privacy-securite"><h3>Stockage, sécurité et conservation</h3><div class="contenu rise">
+  <aside class="brief"><strong>En bref</strong><p>Base de données et photos hébergées à Paris. Chaque donnée a une durée de vie, listée ci-dessous.</p></aside>
+  <div class="prose">
+    <ul>
+      <li><b>Hébergement</b> : base de données et photos à Paris (Supabase).</li>
+      <li><b>Chiffrement</b> : échanges en HTTPS, textes de l’espace famille chiffrés sur ton téléphone, sauvegardes chiffrées.</li>
+      <li><b>Accès</b> : des règles d’accès limitent ce que chacun peut lire ; l’administration est protégée par une double authentification.</li>
+    </ul>
+    <h3>Durées de conservation</h3>
+    <dl class="rows">
+      <div><dt>Compte actif</dt><dd>Pendant toute la durée d’utilisation</dd></div>
+      <div><dt>Suppression du compte</dt><dd>7 jours après ta demande, annulable pendant ce délai</dd></div>
+      <div><dt>Message supprimé</dt><dd>Effacé après 30 jours, sauf signalement en cours</dd></div>
+      <div><dt>Message de salon</dt><dd>Peut être effacé après 30 jours</dd></div>
+      <div><dt>Élément supprimé de l’espace famille</dt><dd>7 jours</dd></div>
+      <div><dt>Demandes d’aide</dt><dd>Jusqu’à la suppression du compte</dd></div>
+      <div><dt>Copie d’export</dt><dd>24 heures</dd></div>
+      <div><dt>Notifications</dt><dd>180 jours</dd></div>
+      <div><dt>Commentaires d’un live</dt><dd>24 heures après la fin</dd></div>
+      <div><dt>Journal d’administration</dt><dd>Aucune durée n’est fixée à ce jour</dd></div>
+    </dl>
+    <div>
+      <details><summary>Que deviennent les photos et fichiers retirés ?</summary><div class="body"><div>Une photo retirée, refusée ou liée à un compte supprimé, comme un document ou un vocal retiré, n’est plus affiché. Le fichier est ensuite effacé automatiquement, en général sous 3 jours. Une copie peut rester dans nos sauvegardes chiffrées : écris à <a href="mailto:support@elmariniapp.com">support@elmariniapp.com</a>.</div></div></details>
+    </div>
+  </div>
+</div></section><section id="privacy-partage"><h3>Partage avec des tiers</h3><div class="contenu rise">
+  <aside class="brief"><strong>En bref</strong><p>Aucune vente de données. Seuls les prestataires techniques nécessaires interviennent.</p></aside>
+  <div class="prose">
+    <p><b>Nous ne vendons aucune donnée personnelle.</b></p>
+    <dl class="rows">
+      <div><dt>Supabase</dt><dd>Base de données et photos à Paris, authentification</dd></div>
+      <div><dt>Brevo</dt><dd>E-mails (société française)</dd></div>
+      <div><dt>LiveKit</dt><dd>Vidéo et son des lives</dd></div>
+      <div><dt>Google</dt><dd>Notifications Firebase, et connexion si tu la choisis</dd></div>
+      <div><dt>GitHub Pages</dt><dd>Hébergement de ce site (GitHub, Inc.) ; peut traiter ton adresse IP</dd></div>
+    </dl>
+    <div>
+      <details><summary>Transferts hors de l’Union européenne</summary><div class="body"><div>Ces prestataires peuvent traiter des données hors de l’Union européenne : Supabase s’appuie sur les clauses contractuelles types ; LiveKit, Google et GitHub déclarent adhérer au cadre UE–États-Unis de protection des données.</div></div></details>
+      <details><summary>Traduction, météo et taux de change</summary><div class="body"><div>MyMemory (Translated S.r.l.) reçoit le texte d’un message seulement quand tu touches « Traduire » ; ton téléphone le contacte directement, il voit donc aussi ton adresse IP. MET Norway (météo) et Frankfurter (taux de change) sont interrogés par le serveur Bledna et ne reçoivent aucune donnée te concernant.</div></div></details>
+    </div>
+  </div>
+</div></section><section id="privacy-droits"><h3>Tes droits</h3><div class="contenu rise">
+  <aside class="brief"><strong>En bref</strong><p>Tu peux tout demander. Pour partir : Profil → « Supprimer mon compte et mes données ».</p></aside>
+  <div class="prose">
+    <p>Conformément au RGPD, tu disposes des droits d’<b>accès</b>, de <b>rectification</b>, d’<b>effacement</b>, de <b>portabilité</b>, d’<b>opposition</b> et de <b>limitation</b>. Écris à <a href="mailto:support@elmariniapp.com">support@elmariniapp.com</a> ; réponse sous un mois.</p>
+    <div>
+      <details><summary>Exporter mes données</summary><div class="body"><div>L’export proposé dans Profil ne contient pas les photos, les commentaires de live ni l’inscription à la newsletter : demande-les à la même adresse.</div></div></details>
+      <details><summary>Supprimer mon compte et mes données</summary><div class="body"><div>Depuis Profil → « Supprimer mon compte et mes données », ou sur demande (<a href="#suppression">voir la marche à suivre</a>). Tes données de compte sont effacées. Tes messages publics peuvent rester, sans ton nom : supprime-les avant si tu ne veux pas les laisser.</div></div></details>
+      <details><summary>Faire une réclamation</summary><div class="body"><div>Tu peux saisir la <a href="https://www.cnil.fr/fr/plaintes" rel="noopener noreferrer" target="_blank">CNIL</a> (France) ou l’autorité de protection des données de ton pays.</div></div></details>
+    </div>
+  </div>
+</div></section><section id="privacy-cookies"><h3>Cookies et traceurs</h3><div class="contenu rise">
+  <div class="prose"><p>Ce site ne dépose <b>aucun cookie</b> et n’utilise <b>aucun outil de mesure d’audience</b>.</p></div>
+</div><p>Le choix de langue est enregistré uniquement sur cet appareil.</p></section><section id="privacy-contact"><h3>Contact confidentialité</h3><div class="contenu rise">
+  <div class="prose">
+    <p>Une question, une demande sur tes données ? Écris au support confidentialité. Nous répondons sous un mois au plus.</p>
+    <a class="fleche" href="mailto:support@elmariniapp.com?subject=Confidentialit%C3%A9%20Bledna">Écrire au support</a>
+  </div>
+</div></section></div></details><details id="mentions-legales" class="legal-card"><summary><span class="legal-index" aria-hidden="true">02</span><span data-i18n="mentions" class="legal-heading">Mentions légales</span><span class="legal-plus" aria-hidden="true">+</span></summary><div class="legal-copy" data-legal-doc="mentions" lang="fr" dir="ltr"><p class="note">Dernière mise à jour : 26/12/2026.</p><p><b>Éditeur :</b> Mohamed El Marini, entrepreneur individuel (EI), nom commercial EL MARINI APP, Paris, France. SIREN : 977 802 123 (mise à jour de l'adresse et de l'activité en cours à l'INPI).</p>
+<p><b>Directeur de la publication :</b> Mohamed El Marini.</p>
+<p><b>Hébergeur :</b> Supabase Pte. Ltd., 65 Chulia Street #38-02/03, OCBC Centre, Singapour 049513, legal@supabase.com. La base de données et les photos sont hébergées à Paris.</p>
+<p><b>Hébergeur de ce site :</b> GitHub Pages, service de GitHub, Inc. Il peut traiter ton adresse IP hors de l'Union européenne et déclare adhérer au cadre UE–États-Unis de protection des données.</p>
+<p><b>Contact :</b> <a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a>. Pour signaler un contenu, utilise le formulaire de l'application (Légal Bledna) ou cette adresse.</p>
+<p>Bledna est un média d'information et un annuaire de professionnels. Bledna ne vend aucun produit ou service des professionnels référencés et n'encaisse aucun paiement entre membres et professionnels. Aucune offre payante n'est ouverte à ce jour : l'application ne permet aucun achat.</p></div></details><details id="cgu" class="legal-card"><summary><span class="legal-index" aria-hidden="true">03</span><span data-i18n="terms" class="legal-heading">Conditions d'utilisation</span><span class="legal-plus" aria-hidden="true">+</span></summary><div class="legal-copy" data-legal-doc="terms" lang="fr" dir="ltr"><p class="note">Dernière mise à jour : 28/12/2026.</p><h2>Conditions d'utilisation (CGU)</h2><ul><li><b>Objet.</b> Information générale (démarches, actualité, culture), forum communautaire modéré et annuaire de professionnels à contact direct.</li>
+<li><b>Compte.</b> Lecture libre ; publication réservée aux comptes connectés (Google ou e-mail). Tu es responsable de ton compte et de ce que tu publies.</li>
+<li><b>Information, pas conseil.</b> Les contenus sont généraux et indicatifs. Ils ne remplacent ni un avocat, un notaire, un médecin, ni les sites officiels. Vérifie toujours la source officielle avant d'agir.</li>
+<li><b>Professionnels.</b> Le contrat se conclut directement entre toi et le professionnel, hors de Bledna. Le badge « Pro vérifié » atteste un contrôle d'identité et d'entreprise, pas la qualité des prestations.</li>
+<li>Aucune offre payante n'est ouverte à ce jour : l'application ne permet aucun achat.</li>
+<li><b>Interdits.</b> Arnaques, demandes d'argent entre membres, propos haineux, usurpation d'identité, publication de documents personnels (CNIE, passeport, RIB), spam et démarchage.</li>
+<li><b>Sanctions.</b> Avertissement, retrait de contenu, suspension ou suppression du compte selon la gravité. Partager des coordonnées bloque automatiquement la publication : 1 heure, puis 24 heures, puis jusqu'à une décision de l'équipe. Les autres sanctions sont décidées par une personne.</li>
+<li><b>Disponibilité.</b> Bledna peut évoluer, être interrompu pour maintenance ou corrigé sans préavis. Les informations peuvent contenir des erreurs : signale-les, on corrige.</li>
+<li><b>Âge.</b> Compte réservé aux personnes ayant l'âge requis par la loi de leur pays de résidence ; les contenus enfants restent sous la responsabilité des parents.</li></ul><h2 id="charte">Charte du forum et modération</h2><ul><li><b>Respect.</b> Aucune insulte, propos haineux ou discrimination.</li>
+<li><b>Anti-arnaque.</b> Demandes d'argent, numéros de téléphone, liens de paiement et « bons plans » financiers sont bloqués automatiquement puis relus par un humain. N'envoie jamais d'argent à un membre.</li>
+<li><b>Forum 100 % public.</b> Aucun message privé et aucune messagerie privée entre membres : toutes les questions et réponses sont publiques et visibles par la communauté, pour éviter abus et arnaques. Partager un numéro de téléphone, un e-mail ou un lien de contact (WhatsApp, réseaux sociaux, messageries) dans une question ou une réponse est interdit : avertissement avant publication, masquage automatique et signalement à la modération. <b>Seule exception :</b> le contact direct d’un professionnel vérifié, uniquement depuis sa fiche dans l’annuaire Pros — jamais depuis le forum.</li>
+<li><b>Comptes vérifiés.</b> Publication réservée aux comptes connectés ; badge « Membre vérifié » lié au compte. Les pros ont un badge distinct et ne démarchent pas en privé.</li>
+<li><b>Liens, mots interdits, nouveaux comptes.</b> Liens externes masqués et soumis à validation de la modération, surtout pour les nouveaux comptes. Insultes, propos haineux et arnaques masqués avec alerte. Premier message d’un nouveau compte vérifié avant publication et limite de publications les premiers jours.</li>
+<li><b>Photos, vocaux et documents PDF.</b> Ils peuvent être vérifiés avant publication. Ils peuvent être signalés, et sont retirés après relecture si non conformes.</li>
+<li><b>Réponse retenue.</b> Réservée à l’auteur de la question, à l’administrateur et aux modérateurs.</li>
+<li><b>Signalement.</b> Chaque message et chaque fiche pro peuvent être signalés. Objectif de relecture : 24 h ouvrées.</li>
+<li><b>Retrait.</b> Tout contenu manifestement illicite signalé est retiré promptement après vérification, conformément au statut d'hébergeur.</li>
+<li><b>Sanctions.</b> Avertissement, retrait, suspension temporaire, suppression définitive du compte. Les décisions sont journalisées.</li>
+<li><b>Lives.</b> Ils sont animés par des membres autorisés et suivent les mêmes règles. Bledna ne les enregistre pas.</li>
+<li><b>Blocage.</b> Tu peux bloquer un membre depuis son profil.</li>
+<li><b>Motif et contestation.</b> La notification de modération n'indique pas toujours le motif. Demande-le, ou conteste la décision, à <a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a>.</li>
+<li><b>Vie privée.</b> Ne publie jamais de documents personnels, ni les tiens ni ceux d'autrui.</li></ul><h2>Règles de l'annuaire et des avis</h2><ul><li>Seuls des <b>professionnels identifiés</b> figurent dans l'annuaire : pas d'annonces de vente entre particuliers, pas de covoiturage ni de transport de colis entre particuliers.</li>
+<li>Le badge « Pro vérifié » = identité et entreprise contrôlées, licence quand le métier l'exige. Il ne garantit pas la qualité.</li>
+<li>Les avis doivent venir d'une expérience réelle ; faux avis, avis achetés et représailles sont interdits et retirés.</li>
+<li>Toute mise en avant payée est étiquetée « Sponsorisé ». Le classement non sponsorisé ne s'achète pas.</li>
+<li>Avant tout engagement : vérifie l'identité du pro, exige un écrit (prestation, prix total, délais), garde les documents.</li></ul><h2>Conditions professionnelles</h2><ul><li>Bledna vend aux professionnels de la <b>visibilité</b> : fiche dans l'annuaire, badge après contrôle, statistiques de vues et de clics contact, mise en avant sponsorisée étiquetée. Pas des clients, pas des résultats garantis, aucune commission sur les contrats.</li>
+<li>Le professionnel est responsable de ses informations, prix, logo, photos et prestations.</li>
+<li>Il certifie détenir les droits sur son logo et ses photos ; tout visuel signalé pour contrefaçon peut être retiré.</li>
+<li>Aucune offre payante n'est ouverte à ce jour : l'application ne permet aucun achat.</li>
+<li>En cas de plaintes répétées ou d'arnaque confirmée, la fiche peut être suspendue puis retirée.</li></ul><h2>Propriété intellectuelle</h2><ul><li><b>Tes contenus</b> (messages, photo de profil) restent à toi. Tu accordes à Bledna le droit de les afficher dans l'application pour faire fonctionner le service.</li>
+<li><b>Logos et photos des pros :</b> le professionnel certifie détenir les droits. Tout titulaire de droits peut signaler une contrefaçon ; le visuel est retiré après vérification.</li>
+<li><b>Contenus Bledna</b> (textes, design, marque) sont protégés : pas de réutilisation commerciale sans accord écrit.</li>
+<li><b>Actualité :</b> titres et liens renvoient aux éditeurs ; les flux TV/radio ouvrent les lecteurs officiels des diffuseurs. Aucune rediffusion par Bledna.</li></ul><h2>Médiation et litiges</h2><ul><li><b>Avec un professionnel :</b> le contrat est entre toi et lui. Réclame d'abord auprès du pro par écrit, garde les preuves, puis saisis le médiateur ou l'autorité compétente de son secteur et de son pays. Bledna peut retirer la fiche en cas d'arnaque confirmée, mais n'est pas partie au contrat.</li>
+<li><b>Avec Bledna :</b> écris-nous d'abord à <a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a>. Aucun médiateur de la consommation n'est désigné à ce jour, aucune vente n'étant ouverte.</li>
+<li><b>Droit applicable :</b> il sera précisé avant le lancement commercial, sans priver le consommateur des protections impératives de son pays de résidence.</li></ul><h2>Transparence sponsorisé</h2><p>Aucune offre payante n'est ouverte à ce jour : l'application ne permet aucun achat. Toute fiche ou mise en avant payée doit porter l'étiquette « Sponsorisé » et la mention « Publicité payée par ce professionnel », visibles avant le contact. Bledna ne vend ni coordonnées de membres, ni demandes à l'unité, et ne touche aucune commission sur les contrats conclus avec les pros.</p></div></details><details id="suppression" class="legal-card"><summary><span class="legal-index" aria-hidden="true">04</span><span data-i18n="deleteAccount" class="legal-heading">Supprimer mon compte</span><span class="legal-plus" aria-hidden="true">+</span></summary><div class="legal-copy" data-legal-doc="delete" lang="fr" dir="ltr"><p class="note">Dernière mise à jour : 28/12/2026.</p><h2>Depuis l'application</h2><ol><li>Ouvre Bledna et connecte-toi.</li><li>Va dans <b>Profil</b>.</li><li>Touche ce bouton, puis confirme : <b>Supprimer mon compte et mes données</b></li></ol>
+<p>La suppression est programmée 7 jours plus tard. Tu peux l'annuler pendant ce délai depuis ton profil.</p>
+<h2>Sans l'application</h2><p>Écris à <a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a> depuis l'adresse de ton compte, avec pour objet « Suppression de mon compte ». Cela vaut aussi si tu t'es inscrit avec Google.</p>
+<h2>Ce qui est effacé</h2><p><b>Suppression de compte.</b> Depuis Profil → « Supprimer mon compte et mes données », ou sur demande. Tes données de compte sont effacées. Tes messages publics peuvent rester, sans ton nom : supprime-les avant si tu ne veux pas les laisser.</p>
+<p><b>Photos.</b> Une photo retirée, refusée ou liée à un compte supprimé n'est plus affichée. Son fichier est ensuite effacé automatiquement, en général sous 3 jours. Une copie peut rester dans nos sauvegardes chiffrées : écris à <a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a>.</p>
+<p><b>Durées.</b> Compte actif : durée d'utilisation. Suppression du compte : 7 jours après ta demande, que tu peux annuler pendant ce délai. Message supprimé : effacé après 30 jours, sauf signalement en cours. Message de salon : peut être effacé après 30 jours. Élément supprimé de l'espace famille : 7 jours. Demandes d'aide : jusqu'à la suppression du compte. Copie d'export : 24 heures. Notifications : 180 jours. Commentaires d'un live : 24 heures après la fin. Journal d'administration : aucune durée n'est fixée à ce jour.</p>
+<h2>Obtenir une copie de mes données</h2><p><b>Tes droits.</b> Accès, rectification, effacement, portabilité, opposition et limitation. Demande à <a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a> ; réponse sous un mois. L'export proposé dans Profil ne contient pas les photos, les commentaires de live ni l'inscription à la newsletter : demande-les à la même adresse. Réclamation possible auprès de la CNIL (France) ou de l'autorité de ton pays.</p></div></details></div></section></main>
+
+<footer>
+  <div class="foot-top">
+    <span class="fb">Bledna · EL MARINI APP</span>
+    <nav class="foot-links" aria-label="Liens de pied de page" data-i18n-aria="footerNavAria">
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#pros" data-i18n="navPros">Pros vérifiés</a>
+      <a href="#cercle" data-i18n="joinCircle">Rejoindre le cercle</a>
+      <a href="#echanges" data-i18n="navLive">Échanges live</a>
+      <a href="#patrimoine" data-i18n="navHeritage">Patrimoine</a>
+      <a href="#confidentialite" data-i18n="navPrivacy">Confidentialité</a>
+      <a href="#cgu" data-i18n="terms">Conditions d'utilisation</a>
+      <a href="#suppression" data-i18n="deleteAccount">Supprimer mon compte</a>
+    <a href="#marhaba" data-i18n="marhabaHeading">Opération Marhaba.</a><a href="#mentions-legales" data-i18n="mentions">Mentions légales</a><a href="#charte" data-i18n="charter">Charte communautaire</a></nav>
+  </div>
+
+  <div class="foot-lang" role="group" aria-label="Choisir la langue" data-i18n-aria="chooseLanguage">
+    <span class="foot-lang-label" data-i18n="languageLabel">Langue</span>
+    <button class="lang-btn" type="button" data-lang="fr" lang="fr" aria-pressed="true">Français</button><button class="lang-btn" type="button" data-lang="en" lang="en" aria-pressed="false">English</button><button class="lang-btn" type="button" data-lang="nl" lang="nl" aria-pressed="false">Nederlands</button><button class="lang-btn" type="button" data-lang="es" lang="es" aria-pressed="false">Español</button><button class="lang-btn" type="button" data-lang="it" lang="it" aria-pressed="false">Italiano</button><button class="lang-btn" type="button" data-lang="de" lang="de" aria-pressed="false">Deutsch</button><button class="lang-btn" type="button" data-lang="ar" lang="ar" aria-pressed="false">العربية</button><button class="lang-btn" type="button" data-lang="pt" lang="pt" aria-pressed="false">Português</button>
+    <p class="foot-lang-note" data-i18n="langStorageNote">Ton choix de langue est conservé sur cet appareil.</p>
+  </div>
+
+  <div class="foot-identity">
+    <svg class="flag-ma" width="84" height="56" role="img" aria-label="Drapeau du Maroc" data-i18n-aria="flagAlt"><use href="#flag-ma"></use></svg>
+    <p class="motto" lang="ar" dir="rtl">الله، الوطن، الملك</p>
+    <span class="rule" aria-hidden="true"></span>
+  </div>
+  <div class="foot-word" aria-hidden="true">Bledna<span class="pt">.</span></div>
+  <div class="foot-base">
+    <span data-i18n="footTagline">Le Maroc, où que tu vives.</span>
+    <a href="mailto:support@elmariniapp.com">support@elmariniapp.com ↗</a>
+    <a href="#top" data-i18n-html="topHtml">Haut de page ↑</a>
+  </div>
+</footer>
+
+
+<dialog class="preview-dialog" id="previewDialog"><div class="preview-dialog-head"><span class="preview-dialog-title"></span><button type="button" data-i18n="previewClose" data-i18n-aria="previewClose" aria-label="Fermer">Fermer</button></div><img alt=""></dialog><script src="lenis.min.js"></script>
+<script src="legal-data.js"></script><script src="vitrine.js"></script>
+</body>
+</html>
