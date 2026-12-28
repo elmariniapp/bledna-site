@@ -120,3 +120,14 @@ header nav a.opt{display:none}
 .rv{opacity:1;transform:none}
 .draw{stroke-dashoffset:0}
 }
+
+/* Choix de la langue, et arabe de droite à gauche */
+footer .langs{display:flex;flex-wrap:wrap;gap:6px 16px;width:100%}
+footer .langs a{text-decoration:none}
+footer .langs a[aria-current]{color:var(--gold);font-weight:700}
+[dir=rtl] body,[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[dir=rtl] .kicker{font-family:Jakarta,Naskh,system-ui,sans-serif;letter-spacing:0}
+[dir=rtl] header b,[dir=rtl] footer b{margin-right:0;margin-left:auto}
+.doc>p+p{margin-top:16px}
+.doc h2+p,.doc .note+*{margin-top:22px}
+.doc-head h1{overflow-wrap:anywhere;hyphens:auto}
+@media(max-width:480px){.doc-head h1{font-size:clamp(22px,7.4vw,36px)}}
