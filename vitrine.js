@@ -7,6 +7,10 @@
   /* Chaque clé : [français, anglais, néerlandais, espagnol, italien,
      allemand, arabe, portugais] */
   var I18N = {
+  "skipLink": ["Aller au contenu","Skip to content","Naar de inhoud","Ir al contenido","Vai al contenuto","Zum Inhalt springen","انتقل إلى المحتوى","Ir para o conteúdo"],
+  "aboutLabel": ["À propos","About","Over ons","Quiénes somos","Chi siamo","Über uns","من نحن","Quem somos"],
+  "aboutTitle": ["Qui est Bledna ?","What is Bledna?","Wat is Bledna?","¿Qué es Bledna?","Che cos’è Bledna?","Was ist Bledna?","ما هي Bledna؟","O que é a Bledna?"],
+  "aboutBody": ["Bledna est une application indépendante éditée par EL MARINI APP, pensée pour les Marocains vivant à l’étranger. Elle réunit les services essentiels, un annuaire de professionnels vérifiés et des espaces d’échange, pour garder le lien avec le Maroc. Elle est gratuite pour les membres, et tes données personnelles ne sont pas vendues.","Bledna is an independent app published by EL MARINI APP, designed for Moroccans living abroad. It brings together essential services, a directory of verified professionals and places to talk, so you stay connected with Morocco. It is free for members, and your personal data is not sold.","Bledna is een onafhankelijke app van EL MARINI APP, bedoeld voor Marokkanen in het buitenland. Ze bundelt essentiële diensten, een gids van geverifieerde professionals en plekken om te praten, zodat je verbonden blijft met Marokko. Ze is gratis voor leden en je persoonsgegevens worden niet verkocht.","Bledna es una aplicación independiente editada por EL MARINI APP, pensada para los marroquíes que viven en el extranjero. Reúne los servicios esenciales, un directorio de profesionales verificados y espacios para conversar, para mantener el vínculo con Marruecos. Es gratuita para los miembros y tus datos personales no se venden.","Bledna è un’app indipendente pubblicata da EL MARINI APP, pensata per i marocchini che vivono all’estero. Riunisce i servizi essenziali, un elenco di professionisti verificati e spazi di confronto, per restare legati al Marocco. È gratuita per i membri e i tuoi dati personali non vengono venduti.","Bledna ist eine unabhängige App von EL MARINI APP für Marokkaner im Ausland. Sie vereint wichtige Services, ein Verzeichnis geprüfter Profis und Orte zum Austausch, damit du mit Marokko verbunden bleibst. Für Mitglieder ist sie kostenlos, und deine persönlichen Daten werden nicht verkauft.","Bledna تطبيق مستقل تنشره EL MARINI APP، موجّه للمغاربة المقيمين بالخارج. يجمع الخدمات الأساسية ودليلاً للمهنيين الموثّقين وفضاءات للنقاش، لتبقى مرتبطاً بالمغرب. وهو مجاني للأعضاء، ولا تُباع معطياتك الشخصية.","A Bledna é uma aplicação independente publicada pela EL MARINI APP, pensada para os marroquinos que vivem no estrangeiro. Reúne os serviços essenciais, um diretório de profissionais verificados e espaços de conversa, para manter a ligação a Marrocos. É gratuita para os membros e os teus dados pessoais não são vendidos."],
   "metaTitle": [
     "Bledna — Le Maroc, où que tu vives",
     "Bledna — Morocco, wherever you live",
@@ -2221,12 +2225,14 @@
 
   /* ---- progress + parallax (single rAF) ---- */
   var bar = document.getElementById("progressBar");
+  var topBar = document.querySelector("body > header");
   var parallaxImgs = Array.prototype.slice.call(document.querySelectorAll(".parallax"));
   var ticking = false;
   function onScrollFrame(){
     ticking = false;
     var max = document.documentElement.scrollHeight - window.innerHeight;
     var y = window.scrollY || 0;
+    if(topBar){ topBar.classList.toggle("is-scrolled", y > 8); }
     if(bar){ bar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, y / max) : 0) + ")"; }
     if(!reduced){
       parallaxImgs.forEach(function(img){
@@ -2281,6 +2287,7 @@
         setMenu(false);
         setTimeout(function(){ goTo(target); }, reduced ? 0 : 420);
       } else { goTo(target); }
+      if(a.className === "skip-link"){ target.focus({ preventScroll: true }); }
       history.replaceState(null, "", id);
   });
 

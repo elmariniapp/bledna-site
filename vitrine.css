@@ -1,5 +1,5 @@
 :root{
-  --white:#ffffff; --ink:#0b0d12; --ink2:#454b57; --ink3:#8b919d;
+  --white:#ffffff; --ink:#0b0d12; --ink2:#454b57; --ink3:#666c78;
   --line:#e6e8ee; --majorelle:#1f3bdc; --majorelle-deep:#12257f;
   --emerald:#00a86b; --emerald-deep:#007a4d; --pine:#04382a;
   --gold:#c39a3b; --flag-red:#c1272d; --red:#d42027; --red-deep:#a8121a; --red-bright:#ff4d4d; --flag-green:#006233; --sky:#eef2ff; --mint:#e8f6ef;
@@ -628,3 +628,13 @@ footer{padding-top:clamp(52px,7vh,86px)}
 header nav{gap:clamp(16px,2.1vw,30px)}
 .marhaba-card .btn{font-variant-emoji:text}
 .marhaba-card a[data-i18n="marhabaLink"]::after{content:"";display:inline-block;width:12px;height:12px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M4 12 12 4M5 4h7v7'/%3E%3C/svg%3E") center/contain no-repeat}
+
+/* En-tête opaque dès que la page défile : le contenu ne se lit plus au travers. */
+body>header.is-scrolled{mix-blend-mode:normal;color:var(--ink);background:#fff;box-shadow:0 1px 0 var(--line)}
+body>header.is-scrolled .brand i,body>header.is-scrolled nav a::after{background:var(--ink)}
+body>header.is-scrolled .burger{color:var(--ink)}
+body>header.is-scrolled .lang-select{color:var(--ink);border-color:rgba(11,13,18,.7);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%230b0d12' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")}
+body>header.is-scrolled .lang-select:focus-visible{outline-color:var(--ink)}
+.skip-link{position:fixed;top:-120px;inset-inline-start:12px;z-index:100;background:#fff;color:var(--ink);padding:12px 18px;border-radius:999px;border:1.5px solid var(--ink);font-weight:680;text-decoration:none}
+.skip-link:focus{top:12px}
+main:focus{outline:none}
