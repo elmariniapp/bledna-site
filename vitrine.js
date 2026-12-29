@@ -512,12 +512,12 @@
     "<b>Zero avaliações falsas, zero notas falsas.</b> A confiança não se compra."
   ],
   "check3Html": [
-    "<b>Le badge se mérite.</b> Bledna vérifie avant d'afficher « Pro vérifié » ; un abonnement ne le donne jamais.",
-    "<b>The badge is earned.</b> Bledna checks before showing “Verified pro”; a subscription never grants it.",
+    "<b>Le badge se mérite.</b> Bledna vérifie avant d'afficher « Pro vérifié » ; aucun achat ne le donne.",
+    "<b>The badge is earned.</b> Bledna checks before showing “Verified pro”; no purchase grants it.",
     "<b>De badge moet je verdienen.</b> Bledna controleert voordat “Geverifieerde professional” verschijnt; een abonnement geeft hem nooit.",
     "<b>La insignia se gana.</b> Bledna comprueba antes de mostrar «Profesional verificado»; una suscripción nunca la concede.",
     "<b>Il badge si merita.</b> Bledna controlla prima di mostrare «Professionista verificato»; un abbonamento non lo concede mai.",
-    "<b>Das Abzeichen muss man sich verdienen.</b> Bledna prüft, bevor „Geprüfter Profi“ erscheint; ein Abo verleiht es nie.",
+    "<b>Das Abzeichen muss man sich verdienen.</b> Bledna prüft, bevor „Geprüfter Profi“ erscheint; kein Kauf verleiht es.",
     "<b>الشارة تُستحق.</b> تتحقق Bledna قبل إظهار «مهني موثّق»؛ والاشتراك لا يمنحها أبداً.",
     "<b>O distintivo conquista-se.</b> A Bledna verifica antes de mostrar «Profissional verificado»; uma subscrição nunca o concede."
   ],
@@ -592,14 +592,14 @@
     "Tornas-te visível"
   ],
   "step3Body": [
-    "Les offres de visibilité professionnelle ne sont pas encore ouvertes. Bledna reste gratuite pour les membres.",
-    "Professional visibility offers are not open yet. Bledna remains free for members.",
-    "Aanbiedingen voor professionele zichtbaarheid zijn nog niet beschikbaar. Bledna blijft gratis voor leden.",
-    "Las ofertas de visibilidad profesional aún no están disponibles. Bledna sigue siendo gratuita para los miembros.",
-    "Le offerte di visibilità professionale non sono ancora attive. Bledna resta gratuita per i membri.",
-    "Angebote für professionelle Sichtbarkeit sind noch nicht verfügbar. Bledna bleibt für Mitglieder kostenlos.",
-    "عروض الظهور المهني غير متاحة بعد. يبقى Bledna مجانياً للأعضاء.",
-    "As ofertas de visibilidade profissional ainda não estão disponíveis. A Bledna continua gratuita para os membros."
+    "Une fois ta fiche vérifiée, tu choisis ta visibilité pour 30 ou 90 jours. Un seul paiement, sans renouvellement. Bledna reste gratuite pour les membres.",
+    "Once your listing is verified, you choose your visibility for 30 or 90 days. One payment, no renewal. Bledna stays free for members.",
+    "Zodra je vermelding geverifieerd is, kies je je zichtbaarheid voor 30 of 90 dagen. Eén betaling, geen verlenging. Bledna blijft gratis voor leden.",
+    "Cuando tu ficha esté verificada, eliges tu visibilidad por 30 o 90 días. Un solo pago, sin renovación. Bledna sigue siendo gratis para los miembros.",
+    "Una volta verificata la scheda, scegli la tua visibilità per 30 o 90 giorni. Un solo pagamento, senza rinnovo. Bledna resta gratuita per i membri.",
+    "Sobald dein Profil geprüft ist, wählst du deine Sichtbarkeit für 30 oder 90 Tage. Eine Zahlung, keine Verlängerung. Bledna bleibt für Mitglieder kostenlos.",
+    "بعد التحقق من بطاقتك تختار ظهورك لمدة 30 أو 90 يومًا. دفعة واحدة دون تجديد. تبقى Bledna مجانية للأعضاء.",
+    "Depois de verificada a ficha, escolhes a tua visibilidade por 30 ou 90 dias. Um único pagamento, sem renovação. O Bledna continua gratuito para os membros."
   ],
   "writeHtml": [
     "Écrire à Bledna <span class=\"arr\" aria-hidden=\"true\">↗</span>",

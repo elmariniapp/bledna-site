@@ -137,7 +137,7 @@
         <ul class="checks reveal">
           <li><span class="tick" aria-hidden="true"><svg width="15" height="15" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"></path></svg></span><span data-i18n-html="check1Html"><b>Null falsche Profis.</b> Keine erfundenen Einträge, um das Verzeichnis zu füllen.</span></li>
           <li><span class="tick" aria-hidden="true"><svg width="15" height="15" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"></path></svg></span><span data-i18n-html="check2Html"><b>Null falsche Bewertungen, null falsche Noten.</b> Vertrauen kann man nicht kaufen.</span></li>
-          <li><span class="tick" aria-hidden="true"><svg width="15" height="15" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"></path></svg></span><span data-i18n-html="check3Html"><b>Das Abzeichen muss man sich verdienen.</b> Bledna prüft, bevor „Geprüfter Profi“ erscheint; ein Abo verleiht es nie.</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="15" height="15" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"></path></svg></span><span data-i18n-html="check3Html"><b>Das Abzeichen muss man sich verdienen.</b> Bledna prüft, bevor „Geprüfter Profi“ erscheint; kein Kauf verleiht es.</span></li>
         </ul>
         <div class="cta-row">
           <a class="btn btn--solid" data-magnetic href="#cercle" data-i18n-html="joinCircleHtml">Dem Kreis beitreten <span class="arr" aria-hidden="true">↓</span></a>
@@ -152,7 +152,7 @@
       <ol class="cercle-steps">
         <li><span class="n" aria-hidden="true">1</span><div><b data-i18n="step1Title">Schreib uns</b><p data-i18n-html="step1BodyHtml">Dein Beruf, deine Stadt und deine Tätigkeit, an <a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a>.</p></div></li>
         <li><span class="n" aria-hidden="true">2</span><div><b data-i18n="step2Title">Bledna prüft</b><p data-i18n="step2Body">Jeder Eintrag wird geprüft, bevor er erscheint. Das Abzeichen „Geprüfter Profi“ verdient man sich, man kauft es nie.</p></div></li>
-        <li><span class="n" aria-hidden="true">3</span><div><b data-i18n="step3Title">Du wirst sichtbar</b><p data-i18n="step3Body">Angebote für professionelle Sichtbarkeit sind noch nicht verfügbar. Bledna bleibt für Mitglieder kostenlos.</p></div></li>
+        <li><span class="n" aria-hidden="true">3</span><div><b data-i18n="step3Title">Du wirst sichtbar</b><p data-i18n="step3Body">Sobald dein Profil geprüft ist, wählst du deine Sichtbarkeit für 30 oder 90 Tage. Eine Zahlung, keine Verlängerung. Bledna bleibt für Mitglieder kostenlos.</p></div></li>
       </ol>
       <div class="cta-row">
         <a class="btn btn--solid" data-magnetic id="writeBledna" data-i18n-html="writeHtml" href="mailto:support@elmariniapp.com">An Bledna schreiben <span class="arr" aria-hidden="true">↗</span></a>
@@ -349,7 +349,7 @@
     <ul>
       <li>Nachrichten, Fotos, Live-Kommentare, Sprachnachrichten.</li>
       <li>Meldungen und Hilfeanfragen.</li>
-      <li>Für Profis: die Angaben in ihrem Eintrag.</li>
+      <li>Für Profis: die Angaben in ihrem Eintrag und zu ihren Käufen (Angebot, Datum, Betrag, Bestellnummer), nie ihre Bankkarte.</li>
     </ul>
     <h3>Technische Daten</h3>
     <p>Gerätekennung für Benachrichtigungen, Zeitzone des Telefons für pünktliche Erinnerungen und Sicherheitsdaten.</p>
@@ -367,7 +367,7 @@
       <li><b>Personalisieren</b>: Konto, Sprache, Städte und Verzeichnis.</li>
       <li><b>Betreiben</b>: Forum, Lives und Familienbereich.</li>
       <li><b>Schützen</b>: moderieren und Betrug bekämpfen.</li>
-      <li><b>Profis prüfen</b>: Bledna prüft, bevor das Abzeichen „Geprüfter Profi“ erscheint; ein Abo verleiht es nie.</li>
+      <li><b>Profis prüfen</b>: Bledna prüft, bevor das Abzeichen „Geprüfter Profi“ erscheint; kein Kauf verleiht es.</li>
       <li><b>Informieren</b>: die von dir gewählten Benachrichtigungen und der Newsletter.</li>
       <li><b>Einhalten</b> unserer gesetzlichen Pflichten.</li>
     </ul>
@@ -415,6 +415,7 @@
       <div><dt>Brevo</dt><dd>E-Mails (französisches Unternehmen)</dd></div>
       <div><dt>LiveKit</dt><dd>Bild und Ton der Lives</dd></div>
       <div><dt>Google</dt><dd>Firebase-Benachrichtigungen und Anmeldung, falls du sie wählst</dd></div>
+      <div><dt>Google Play, App Store</dt><dd>Zahlungen der Profis</dd></div>
       <div><dt>GitHub Pages</dt><dd>Hosting dieser Website (GitHub, Inc.); kann deine IP-Adresse verarbeiten</dd></div>
     </dl>
     <div>
@@ -444,11 +445,11 @@
 <p><b>Hosting:</b> Supabase Pte. Ltd., 65 Chulia Street #38-02/03, OCBC Centre, Singapur 049513, legal@supabase.com. Datenbank und Fotos werden in Paris gehostet.</p>
 <p><b>Hosting dieser Website:</b> GitHub Pages, ein Dienst von GitHub, Inc. Er kann deine IP-Adresse außerhalb der Europäischen Union verarbeiten und erklärt, dem EU-US-Datenschutzrahmen beizutreten.</p>
 <p><b>Kontakt:</b> <a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a>. Um Inhalte zu melden, nutze das Formular in der App (Rechtliches bei Bledna) oder diese Adresse.</p>
-<p>Bledna ist ein Informationsmedium und ein Verzeichnis von Profis. Bledna verkauft keine Produkte oder Dienstleistungen der gelisteten Profis und nimmt keine Zahlungen zwischen Mitgliedern und Profis entgegen. Derzeit ist kein kostenpflichtiges Angebot geöffnet: Die App ermöglicht keinen Kauf.</p></div></details><details id="cgu" class="legal-card"><summary><span class="legal-index" aria-hidden="true">03</span><span data-i18n="terms" class="legal-heading">Nutzungsbedingungen</span><span class="legal-plus" aria-hidden="true">+</span></summary><div class="legal-copy" data-legal-doc="terms" lang="de" dir="ltr"><p class="note">Letzte Aktualisierung: 29/12/2026.</p><h2>Nutzungsbedingungen (AGB)</h2><ul><li><b>Gegenstand.</b> Allgemeine Information (Behördengänge, Nachrichten, Kultur), moderiertes Community-Forum und Verzeichnis von Profis mit direktem Kontakt.</li>
+<p>Bledna ist ein Informationsmedium und ein Verzeichnis von Fachleuten. Bledna verkauft keine Produkte oder Leistungen der gelisteten Profis und nimmt keine Zahlungen zwischen Mitgliedern und Profis entgegen. Profis können bei Bledna eine Sichtbarkeitsdauer bezahlen, über Google Play oder den App Store.</p></div></details><details id="cgu" class="legal-card"><summary><span class="legal-index" aria-hidden="true">03</span><span data-i18n="terms" class="legal-heading">Nutzungsbedingungen</span><span class="legal-plus" aria-hidden="true">+</span></summary><div class="legal-copy" data-legal-doc="terms" lang="de" dir="ltr"><p class="note">Letzte Aktualisierung: 29/12/2026.</p><h2>Nutzungsbedingungen (AGB)</h2><ul><li><b>Gegenstand.</b> Allgemeine Information (Behördengänge, Nachrichten, Kultur), moderiertes Community-Forum und Verzeichnis von Profis mit direktem Kontakt.</li>
 <li><b>Konto.</b> Lesen ist frei; Veröffentlichen ist angemeldeten Konten vorbehalten (Google oder E-Mail). Du bist für dein Konto und deine Beiträge verantwortlich.</li>
 <li><b>Information, keine Beratung.</b> Die Inhalte sind allgemein und unverbindlich. Sie ersetzen weder Anwalt, Notar oder Arzt noch die offiziellen Websites. Prüfe immer die offizielle Quelle, bevor du handelst.</li>
 <li><b>Profis.</b> Der Vertrag wird direkt zwischen dir und dem Profi geschlossen, außerhalb von Bledna. Das Abzeichen „Geprüfter Profi“ bestätigt eine Kontrolle von Identität und Unternehmen, nicht die Qualität der Leistungen.</li>
-<li>Derzeit ist kein kostenpflichtiges Angebot geöffnet: Die App ermöglicht keinen Kauf.</li>
+<li><b>Kostenlos.</b> Bledna ist für Mitglieder kostenlos. Nur Profis können eine Sichtbarkeitsdauer kaufen, ohne automatische Verlängerung.</li>
 <li><b>Verboten.</b> Betrug, Geldforderungen zwischen Mitgliedern, Hassrede, Identitätsdiebstahl, Veröffentlichung persönlicher Dokumente (CNIE, Reisepass, Bankdaten), Spam und Kaltakquise.</li>
 <li><b>Sanktionen.</b> Verwarnung, Entfernung von Inhalten, Sperrung oder Löschung des Kontos je nach Schwere. Das Teilen von Kontaktdaten sperrt das Veröffentlichen automatisch: 1 Stunde, dann 24 Stunden, dann bis zur Entscheidung des Teams. Eine Beleidigung oder Hassäußerung im Forum ebenso: Verwarnung, dann 5 Minuten, dann 24 Stunden. Andere Sanktionen werden von einer Person entschieden.</li>
 <li><b>Verfügbarkeit.</b> Bledna kann sich ändern, für Wartung unterbrochen oder ohne Ankündigung korrigiert werden. Informationen können Fehler enthalten: Melde sie, wir korrigieren.</li>
@@ -466,20 +467,20 @@
 <li><b>Lives.</b> Sie werden von berechtigten Mitgliedern geleitet und folgen denselben Regeln. Bledna zeichnet sie nicht auf.</li>
 <li><b>Blockieren.</b> Du kannst ein Mitglied über sein Profil blockieren.</li>
 <li><b>Begründung und Widerspruch.</b> Die Moderationsnachricht nennt nicht immer den Grund. Frage danach oder widersprich der Entscheidung unter <a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a>.</li>
-<li><b>Privatsphäre.</b> Veröffentliche nie persönliche Dokumente, weder deine noch die anderer.</li></ul><h2>Regeln für Verzeichnis und Bewertungen</h2><ul><li>Nur <b>identifizierte Fachleute</b> stehen im Verzeichnis: keine Privatverkäufe, keine Mitfahrgelegenheiten und keine Pakettransporte unter Privatpersonen.</li>
+<li><b>Privatsphäre.</b> Veröffentliche nie persönliche Dokumente, weder deine noch die anderer.</li></ul><h2>Regeln des Verzeichnisses</h2><ul><li>Nur <b>identifizierte Fachleute</b> stehen im Verzeichnis: keine Privatverkäufe, keine Mitfahrgelegenheiten und keine Pakettransporte unter Privatpersonen.</li>
 <li>Abzeichen „Geprüfter Profi“ = Identität und Unternehmen kontrolliert, Lizenz, wenn der Beruf es verlangt. Es garantiert keine Qualität.</li>
-<li>Bewertungen müssen auf echten Erfahrungen beruhen; falsche oder gekaufte Bewertungen und Vergeltung sind verboten und werden entfernt.</li>
-<li>Jede bezahlte Hervorhebung ist als „Gesponsert“ gekennzeichnet. Die nicht gesponserte Reihenfolge ist nicht käuflich.</li>
-<li>Vor jeder Verpflichtung: Prüfe die Identität des Profis, verlange etwas Schriftliches (Leistung, Gesamtpreis, Fristen) und bewahre die Unterlagen auf.</li></ul><h2>Bedingungen für Profis</h2><ul><li>Bledna verkauft Profis <b>Sichtbarkeit</b>: Eintrag im Verzeichnis, Abzeichen nach Kontrolle, Statistiken zu Aufrufen und Kontaktklicks, gekennzeichnete gesponserte Hervorhebung. Keine Kunden, keine garantierten Ergebnisse, keine Provision auf Verträge.</li>
+
+<li>Profis zahlen für ihre Dauer im Verzeichnis, außer wenn Bledna sie schenkt. Profile mit MAX Startseite stehen oben und tragen den Hinweis „Gesponsert“.</li>
+<li>Vor jeder Verpflichtung: Prüfe die Identität des Profis, verlange etwas Schriftliches (Leistung, Gesamtpreis, Fristen) und bewahre die Unterlagen auf.</li></ul><h2>Bedingungen für Profis</h2><ul><li>Bledna verkauft Profis <b>Sichtbarkeit</b>: eine Dauer im Verzeichnis oder mit MAX Startseite auf der Startseite. Prüfung und Abzeichen sind kostenlos und nicht käuflich. Keine Kunden, keine garantierten Ergebnisse, keine Provision auf Verträge.</li>
 <li>Der Profi ist für Angaben, Preise, Logo, Fotos und Leistungen verantwortlich.</li>
 <li>Er bestätigt, die Rechte an Logo und Fotos zu besitzen; jedes wegen Rechtsverletzung gemeldete Bild kann entfernt werden.</li>
-<li>Derzeit ist kein kostenpflichtiges Angebot geöffnet: Die App ermöglicht keinen Kauf.</li>
+<li>Eine Zahlung für 30 oder 90 Tage, über Google Play oder den App Store, ohne Verlängerung. Erstattungen richten sich nach deren Regeln.</li>
 <li>Bei wiederholten Beschwerden oder bestätigtem Betrug kann das Profil ausgesetzt und dann entfernt werden.</li></ul><h2>Geistiges Eigentum</h2><ul><li><b>Deine Inhalte</b> (Beiträge, Profilfoto) bleiben deine. Du erlaubst Bledna, sie in der App anzuzeigen, damit der Dienst funktioniert.</li>
 <li><b>Logos und Fotos der Profis:</b> Der Profi bestätigt, die Rechte zu besitzen. Rechteinhaber können eine Verletzung melden; das Bild wird nach Prüfung entfernt.</li>
 <li><b>Inhalte von Bledna</b> (Texte, Design, Marke) sind geschützt: keine kommerzielle Wiederverwendung ohne schriftliche Zustimmung.</li>
 <li><b>Nachrichten:</b> Titel und Links führen zu den Verlagen; TV- und Radiostreams öffnen die offiziellen Player der Sender. Keine Weiterverbreitung durch Bledna.</li></ul><h2>Schlichtung und Streitfälle</h2><ul><li><b>Mit einem Profi:</b> Der Vertrag besteht zwischen dir und ihm. Beschwere dich zuerst schriftlich beim Profi, bewahre Belege auf und wende dich dann an die zuständige Schlichtungsstelle oder Behörde seiner Branche und seines Landes. Bledna kann das Profil bei bestätigtem Betrug entfernen, ist aber nicht Vertragspartei.</li>
 <li><b>Mit Bledna:</b> Schreib uns zuerst an <a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a>. Bisher ist keine Verbraucherschlichtungsstelle benannt, da kein Verkauf geöffnet ist.</li>
-<li><b>Anwendbares Recht:</b> Es wird vor dem kommerziellen Start festgelegt, ohne Verbrauchern den zwingenden Schutz ihres Wohnsitzlandes zu entziehen.</li></ul><h2>Transparenz bei Gesponsertem</h2><p>Derzeit ist kein kostenpflichtiges Angebot geöffnet: Die App ermöglicht keinen Kauf. Jeder bezahlte Eintrag und jede bezahlte Hervorhebung muss das Label „Gesponsert“ und den Hinweis „Von diesem Profi bezahlte Werbung“ tragen, sichtbar vor dem Kontakt. Bledna verkauft weder Kontaktdaten von Mitgliedern noch einzelne Anfragen und erhält keine Provision auf Verträge mit Profis.</p></div></details><details id="suppression" class="legal-card"><summary><span class="legal-index" aria-hidden="true">04</span><span data-i18n="deleteAccount" class="legal-heading">Mein Konto löschen</span><span class="legal-plus" aria-hidden="true">+</span></summary><div class="legal-copy" data-legal-doc="delete" lang="de" dir="ltr"><p class="note">Letzte Aktualisierung: 28/12/2026.</p><h2>In der App</h2><ol><li>Öffne Bledna und melde dich an.</li><li>Gehe zu <b>Profil</b>.</li><li>Tippe auf diese Schaltfläche und bestätige: <b>Mein Konto und meine Daten löschen</b></li></ol>
+<li><b>Anwendbares Recht:</b> Es wird vor dem kommerziellen Start festgelegt, ohne Verbrauchern den zwingenden Schutz ihres Wohnsitzlandes zu entziehen.</li></ul><h2>Transparenz bei Gesponsertem</h2><p>Profis zahlen für ihre Dauer im Verzeichnis. Eine Startseitenkarte und dasselbe Profil oben im Verzeichnis tragen immer das Label „Gesponsert“ und den Hinweis „Von diesem Profi bezahlte Werbung“ oder „von Bledna geschenkt“, wenn nichts bezahlt wurde. Bledna verkauft weder Kontaktdaten von Mitgliedern noch einzelne Anfragen und erhält keine Provision auf Verträge mit Profis.</p></div></details><details id="suppression" class="legal-card"><summary><span class="legal-index" aria-hidden="true">04</span><span data-i18n="deleteAccount" class="legal-heading">Mein Konto löschen</span><span class="legal-plus" aria-hidden="true">+</span></summary><div class="legal-copy" data-legal-doc="delete" lang="de" dir="ltr"><p class="note">Letzte Aktualisierung: 28/12/2026.</p><h2>In der App</h2><ol><li>Öffne Bledna und melde dich an.</li><li>Gehe zu <b>Profil</b>.</li><li>Tippe auf diese Schaltfläche und bestätige: <b>Mein Konto und meine Daten löschen</b></li></ol>
 <p>Die Löschung wird 7 Tage später ausgeführt. In dieser Zeit kannst du sie in deinem Profil zurücknehmen.</p>
 <h2>Ohne die App</h2><p>Schreib von der Adresse deines Kontos an <a href="mailto:support@elmariniapp.com" dir="ltr">support@elmariniapp.com</a>, mit dem Betreff „Löschung meines Kontos“. Das gilt auch, wenn du dich mit Google registriert hast.</p>
 <h2>Was gelöscht wird</h2><p><b>Kontolöschung.</b> Über Profil → „Mein Konto und meine Daten löschen“ oder auf Anfrage. Deine Kontodaten werden gelöscht. Deine öffentlichen Nachrichten können ohne deinen Namen bestehen bleiben: Lösche sie vorher, wenn du sie nicht stehen lassen willst.</p>
